@@ -41,12 +41,16 @@ on:
         description: "Ripubblica SOLO i Reel falliti dell'ultima corsa di questa settimana (niente mail, Telegram, carosello, nessuna chiamata a Claude)"
         type: boolean
         default: false
+      rimanda_email:
+        description: "Rimanda SOLO la mail (se e' fallita): prende la corsa di questa settimana con '=== Email: FALLITO ===' (o quella di run_id) e la rimanda a tutti i destinatari; niente Reel, Telegram o social, nessuna chiamata a Claude o Gemini"
+        type: boolean
+        default: false
       ripubblica_cosa:
         description: "Cosa ripubblicare (con ripubblica_reel): ig_schede, fb_schede, x, ig_podcast, fb_podcast, carosello, email (rimanda la sola mail, se e' fallita)"
         type: string
         default: "ig_schede,ig_podcast"
       run_id:
-        description: "Facoltativo, con ripubblica_reel: numero della corsa da ripubblicare (dall'indirizzo della pagina del run)"
+        description: "Facoltativo, con ripubblica_reel o rimanda_email: numero della corsa da ripubblicare (dall'indirizzo della pagina del run)"
         type: string
         default: ""
 
@@ -66,7 +70,7 @@ env:
   DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
   SOLO_FACEBOOK: ${{ inputs.solo_facebook && '1' || '' }}
   SOLO_INSTAGRAM: ${{ inputs.solo_instagram && '1' || '' }}
-  RIPUBBLICA: ${{ inputs.ripubblica_reel && '1' || '' }}
+  RIPUBBLICA: ${{ (inputs.ripubblica_reel || inputs.rimanda_email) && '1' || '' }}
   SOLO_PODCAST: ${{ inputs.solo_podcast && '1' || '' }}
   AVVISI_EMAIL: ${{ secrets.AVVISI_EMAIL }}
   # Podcast allegato alla mail: voce Gemini. Senza la chiave la mail parte senza podcast.
@@ -182,12 +186,12 @@ jobs:
 
       # Solo con ripubblica_reel: rifà e ripubblica i Reel indicati di una corsa gia' fatta, con gli
       # articoli (e il podcast) di quella corsa presi dall'artifact. Niente mail ne' Telegram.
-      - name: Ripubblica i Reel
+      - name: Ripubblica i Reel o rimanda la mail
         if: env.RIPUBBLICA == '1'
         env:
           GH_TOKEN: ${{ github.token }}
           RUN_ID: ${{ inputs.run_id }}
-          RIPUBBLICA_COSA: ${{ inputs.ripubblica_cosa }}
+          RIPUBBLICA_COSA: ${{ inputs.rimanda_email && 'email' || inputs.ripubblica_cosa }}
         run: python ripubblica.py
 
       # Caricato anche quando lo step precedente fallisce: il log e' proprio
