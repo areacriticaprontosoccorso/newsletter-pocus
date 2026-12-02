@@ -140,7 +140,7 @@ LI_ABILITATO     = True
 ARCHIVIO_ABILITATO = True
 ARCHIVIO_DIR       = "archivio"
 ARCHIVIO_FILE      = "digest-s{settimana}-{anno}.json"
-RIPUBBLICA_PREDEFINITE = "ig_schede,ig_podcast"
+RIPUBBLICA_PREDEFINITE = "ig_schede"
 # Invio SMTP: se Gmail chiude la connessione si riprova dopo queste pause (secondi). Un errore di
 # accesso o di contenuto non si ripete.
 SMTP_PAUSE_S = (30, 120)
