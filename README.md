@@ -64,6 +64,8 @@ Serve il secret `AVVISI_EMAIL` (l'indirizzo che riceve gli avvisi; senza, l'avvi
 
 ## Podcast (allegato alla mail)
 
+> **Disattivato.** POCUS non genera più il podcast (solo EM e NIV): il workflow imposta `PODCAST: '0'`, quindi niente podcast in mail, su Telegram o nei Reel, niente passi di installazione delle sue dipendenze e niente opzione *solo_podcast*. Il codice resta: per riattivarlo basta togliere quella riga dal workflow (e rimettere l'opzione *solo_podcast*, se serve). Quanto segue descrive come funzionava.
+
 Ogni mercoledì, prima della mail, si genera il podcast della settimana: una voce, come quelli di EM e NIV Weekly Digest. La durata segue il numero di articoli (POCUS esce con 1-5 articoli: circa 35-42 parole di commento per articolo, più saluto e chiusura). Parte **allegato alla mail degli iscritti** come video MP4 (copertina, le schede degli articoli che scorrono mentre se ne parla, sottotitoli; in coda la locandina del corso POCUS con l'invito a voce e i loghi), o come MP3 se il video supera `MAIL_MAX_MB` (15 MB) o se schede e podcast insieme superano `MAIL_TOTALE_MAX_MB` (17 MB). Nella mail compare la riga «Podcast».
 
 - **Codice:** `podcast.py` è lo stesso file di newsletter-ps e Newsletter-NIV (copia identica in tutti e tre: se lo modifichi, modificalo ovunque). Testi e limiti nel blocco «PODCAST SETTIMANALE» di `config.py`: `PODCAST_INTRO`, `PODCAST_PROMPT` (copione sull'ecografia clinica), `PODCAST_PRONUNCIA_IT` e `PODCAST_GRAFIA_FONETICA` (POCUS, eFAST, VExUS, point-of-care…), `PODCAST_TITOLO`, `PODCAST_TEMA`.
