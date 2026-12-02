@@ -42,7 +42,7 @@ on:
         type: boolean
         default: false
       ripubblica_cosa:
-        description: "Cosa ripubblicare (con ripubblica_reel): ig_schede, fb_schede, x, ig_podcast, fb_podcast, carosello"
+        description: "Cosa ripubblicare (con ripubblica_reel): ig_schede, fb_schede, x, ig_podcast, fb_podcast, carosello, email (rimanda la sola mail, se e' fallita)"
         type: string
         default: "ig_schede,ig_podcast"
       run_id:

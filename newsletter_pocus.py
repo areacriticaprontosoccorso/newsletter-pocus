@@ -1517,17 +1517,65 @@ def invia_email(oggetto, html_body, destinatari, allegati=None, media=None):
             log.warning(f"Podcast non allegato ({media}): {e}")
             media = None
 
+    pause = list(getattr(cfg, "SMTP_PAUSE_S", ()))
+    for tentativo in range(len(pause) + 1):
+        try:
+            with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
+                server.login(cfg.GMAIL_USER, cfg.GMAIL_APP_PASSWORD)
+                server.send_message(msg)
+            log.info(f"Email inviata via SMTP a {len(destinatari)} destinatari (Bcc), "
+                     f"{len(allegati or [])} immagini allegate"
+                     + (f", podcast {os.path.basename(media)} allegato" if media else "")
+                     + (f" (al tentativo {tentativo + 1})" if tentativo else ""))
+            return True
+        except (smtplib.SMTPServerDisconnected, ConnectionError, TimeoutError) as e:
+            # Gmail ha chiuso la connessione (limite, controllo di sicurezza): si riprova dopo una pausa
+            if tentativo >= len(pause):
+                log.error(f"Invio SMTP fallito: {e}")
+                return False
+            log.warning(f"Invio SMTP: {e} - riprovo tra {pause[tentativo]} s")
+            time.sleep(pause[tentativo])
+        except Exception as e:
+            log.error(f"Invio SMTP fallito: {e}")
+            return False
+    return False
+
+
+def rinvia_email(articoli, wl):
+    """Rimanda SOLO la mail di una corsa gia' fatta (ripubblica.py, voce 'email'), con gli articoli e
+    il podcast di quella corsa: niente Claude o Gemini, niente Telegram o social. Va usata solo se la
+    mail e' fallita: ai destinatari arriva di nuovo. Con DRY_RUN prepara l'anteprima senza spedire.
+    True se la mail e' partita."""
+    corsi = avvisi.carica_corsi("pocus", base_url=cfg.URL_RAW_REPO)
+    immagini = sorted(pathlib.Path(cfg.IMG_DIR).glob(f"digest-s{str(wl['settimana']).zfill(2)}-*.png"))
+    immagini = [str(x) for x in immagini]
     try:
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
-            server.login(cfg.GMAIL_USER, cfg.GMAIL_APP_PASSWORD)
-            server.send_message(msg)
-        log.info(f"Email inviata via SMTP a {len(destinatari)} destinatari (Bcc), "
-                 f"{len(allegati or [])} immagini allegate"
-                 + (f", podcast {os.path.basename(media)} allegato" if media else ""))
+        with open(cfg.PODCAST_ESITO, encoding="utf-8") as f:
+            esito = json.load(f)
+    except Exception:
+        esito = {}
+    podcast = {k: esito[k] for k in ("mp4", "mp3") if esito.get(k) and os.path.exists(esito[k])} \
+        if esito.get("ok") else None
+    schede_mb = sum(os.path.getsize(p) for p in immagini if os.path.exists(p)) / 1e6
+    media = allegato_podcast(podcast, altri_mb=schede_mb)
+    allegati_mail = [] if (media or "").endswith(".mp4") and cfg.MAIL_SCHEDE_NEL_VIDEO else immagini
+    html_body = build_html(articoli, corsi, podcast_allegato=media)
+    oggetto = f"POCUS Weekly Digest — Settimana {wl['settimana']}/{wl['anno']}"
+    if cfg.DRY_RUN:
+        with open(cfg.DRY_RUN_FILE, "w", encoding="utf-8") as f:
+            f.write(html_body)
+        log.info(f"Email (prova a vuoto): anteprima in {cfg.DRY_RUN_FILE}, podcast "
+                 f"{os.path.basename(media) if media else 'nessuno'}")
         return True
-    except Exception as e:
-        log.error(f"Invio SMTP fallito: {e}")
-        return False
+    destinatari = carica_destinatari()
+    log.info(f"Email: rimando la newsletter della settimana {wl['settimana']}/{wl['anno']} a "
+             f"{len(destinatari)} destinatari")
+    ok = invia_email(oggetto, html_body, destinatari, allegati=allegati_mail, media=media)
+    if not ok and media:
+        log.warning("Invio con il podcast fallito: riprovo senza allegato")
+        ok = invia_email(oggetto, build_html(articoli, corsi), destinatari, allegati=immagini)
+    log.info("=== Email: OK ===" if ok else "=== Email: FALLITO ===")
+    return ok
 
 def telegram_send_message(bot_token, chat_id, text, parse_mode="HTML"):
     """Invia un singolo messaggio Telegram (max 4096 caratteri)."""

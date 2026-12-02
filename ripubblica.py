@@ -8,7 +8,8 @@ Workflow di EM, POCUS e NIV (file identico nei tre repository), opzione `ripubbl
      di questa settimana: si riconosce dall'archivio, che ha "dry_run": false);
   2. rimette nella cartella del repo archivio/, immagini/ e podcast/ di quella corsa;
   3. rigenera le schede e i Reel con il codice attuale (codifica compresa) e pubblica solo le voci
-     di RIPUBBLICA_COSA: ig_schede, fb_schede, x, yt_schede, ig_podcast, fb_podcast, yt_podcast, yt_completo, li_podcast (carosello: 'carosello').
+     di RIPUBBLICA_COSA: ig_schede, fb_schede, x, yt_schede, ig_podcast, fb_podcast, yt_podcast, yt_completo, li_podcast (carosello: 'carosello'). La voce 'email' (solo POCUS)
+     rimanda la sola mail ai destinatari, se e' fallita: va usata solo in quel caso.
 
 Gli articoli, il podcast e le didascalie sono quelli della corsa originale: nessuna chiamata a
 Claude o a Gemini. Con DRY_RUN=1 prepara i file senza pubblicare.
@@ -38,7 +39,7 @@ except ImportError:
 
 log = logging.getLogger("ripubblica")
 
-VOCI = ("carosello", "ig_schede", "fb_schede", "x", "yt_schede", "ig_podcast", "fb_podcast", "yt_podcast", "yt_completo", "li_podcast")
+VOCI = ("carosello", "ig_schede", "fb_schede", "x", "yt_schede", "ig_podcast", "fb_podcast", "yt_podcast", "yt_completo", "li_podcast", "email")
 # Voci predefinite: quelle che di solito falliscono. In config.py (RIPUBBLICA_PREDEFINITE) si adattano
 # al repository (POCUS non ha il podcast). fb_podcast non e' predefinito: ripubblicarlo crea doppioni.
 PREDEFINITE = getattr(cfg, "RIPUBBLICA_PREDEFINITE", "ig_schede,ig_podcast")
@@ -138,16 +139,31 @@ def main():
     _, dati = archivio_della_corsa(".")
     articoli = dati["pubblicati"]
     wl = dati.get("wl") or {"settimana": dati["settimana"], "anno": dati["anno"]}
-    cfg.SOLO_REEL = voci
-    parametri = inspect.signature(nr.pubblica_instagram).parameters
-    if "immagini" in parametri:                # EM e POCUS: le schede della mail; NIV non le ha
-        immagini = sorted(glob.glob(os.path.join(cfg.IMG_DIR,
-                                                 f"digest-s{str(wl['settimana']).zfill(2)}-*.png")))
-        nr.pubblica_instagram(articoli, immagini, wl, dry_run=cfg.DRY_RUN)
-    else:
-        nr.pubblica_instagram(articoli, wl, dry_run=cfg.DRY_RUN)
+    esito = 0
+    if "email" in voci:
+        rinvia = getattr(nr, "rinvia_email", None)
+        if rinvia is None:
+            log.error("Email: la voce 'email' non e' disponibile in questo repository")
+            esito = 1
+        else:
+            try:
+                if not rinvia(articoli, wl):
+                    esito = 1
+            except Exception as e:
+                log.error(f"Email: non rimandata ({e})")
+                esito = 1
+    voci = voci - {"email"}
+    if voci:
+        cfg.SOLO_REEL = voci
+        parametri = inspect.signature(nr.pubblica_instagram).parameters
+        if "immagini" in parametri:                # EM e POCUS: le schede della mail; NIV non le ha
+            immagini = sorted(glob.glob(os.path.join(cfg.IMG_DIR,
+                                                     f"digest-s{str(wl['settimana']).zfill(2)}-*.png")))
+            nr.pubblica_instagram(articoli, immagini, wl, dry_run=cfg.DRY_RUN)
+        else:
+            nr.pubblica_instagram(articoli, wl, dry_run=cfg.DRY_RUN)
     log.info("=== Ripubblicazione finita ===")
-    return 0
+    return esito
 
 
 if __name__ == "__main__":
