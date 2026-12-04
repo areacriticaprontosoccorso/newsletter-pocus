@@ -54,6 +54,12 @@ class Config(unittest.TestCase):
 
 
 class Mail(unittest.TestCase):
+    def setUp(self):
+        for nome in ("GMAIL_USER", "GMAIL_APP_PASSWORD"):
+            p = mock.patch.object(cfg, nome, "valore-finto-" + nome)
+            p.start()
+            self.addCleanup(p.stop)
+
     def _spedita(self, allegati=None, media=None):
         with mock.patch("smtplib.SMTP_SSL") as smtp:
             ok = nl.invia_email("Oggetto", "<p>ciao</p>", ["a@example.org"], allegati=allegati, media=media)

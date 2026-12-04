@@ -1489,7 +1489,13 @@ def _smtp_apri(tentativo):
 
 def invia_email(oggetto, html_body, destinatari, allegati=None, media=None):
     """Spedisce la newsletter (Bcc) con le schede PNG e, se c'e', il podcast (`media`, MP4 o MP3)."""
-    import smtplib
+    if not cfg.GMAIL_USER or not cfg.GMAIL_APP_PASSWORD:
+        # Senza credenziali Gmail chiude la connessione al login ("Connection unexpectedly closed"):
+        # meglio dire subito cosa manca che far sembrare un blocco di Google.
+        mancanti = [n for n, v in (("GMAIL_USER_POCUS", cfg.GMAIL_USER),
+                                   ("GMAIL_APP_PASSWORD", cfg.GMAIL_APP_PASSWORD)) if not v]
+        log.error(f"Invio impossibile: nell'ambiente del workflow manca {', '.join(mancanti)}")
+        return False
 
     # "mixed" contiene l'alternative (testo + HTML) piu' gli allegati PNG.
     msg = MIMEMultipart("mixed")
