@@ -108,6 +108,12 @@ class Allegato(unittest.TestCase):
 
 
 class Genera(unittest.TestCase):
+    def setUp(self):
+        # Il workflow imposta PODCAST=0 (POCUS non genera il podcast): i test lo provano comunque.
+        attivo = mock.patch.object(cfg, "PODCAST_ABILITATO", True)
+        attivo.start()
+        self.addCleanup(attivo.stop)
+
     def test_spento_o_senza_chiave_niente_podcast(self):
         with mock.patch.object(cfg, "PODCAST_ABILITATO", False):
             self.assertIsNone(nl.genera_podcast(ART, WL))
