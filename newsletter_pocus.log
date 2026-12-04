@@ -38,3 +38,883 @@
 2026-11-04 22:04:13,400 [INFO]     [10000001] ecografia vascolare -- POCUS
 2026-11-04 22:04:13,400 [INFO] Composizione: 0 da riviste ecografia/urgenza su 1
 2026-11-04 22:04:13,400 [INFO] Selezione finale: 1 articoli
+2026-12-04 08:30:30,416 [INFO] Email (prova a vuoto): anteprima in anteprima_digest.html, podcast podcast-s49-2026.mp4
+2026-12-04 08:30:30,418 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:30:30,418 [INFO] === Email: OK ===
+2026-12-04 08:30:30,419 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:30:30,420 [WARNING] Invio con il podcast fallito: riprovo senza allegato
+2026-12-04 08:30:30,420 [INFO] === Email: FALLITO ===
+2026-12-04 08:30:30,421 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:30:30,421 [INFO] === Email: OK ===
+2026-12-04 08:30:30,428 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:30:30,428 [ERROR] Email: non rimandata (boom)
+2026-12-04 08:30:30,428 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:30:30,431 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:30:30,436 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:30:30,438 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:30:30,439 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:30:33,355 [WARNING] Archivio non scritto: [Errno 2] No such file or directory: '/proc/vietato'
+2026-12-04 08:30:33,356 [INFO] Archivio scritto in /tmp/tmp94pf1cok/digest-s07-2026.json
+2026-12-04 08:30:33,362 [INFO] Avviso inviato
+2026-12-04 08:30:33,363 [INFO] Avviso inviato
+2026-12-04 08:30:33,363 [WARNING] Avviso non inviato: rete
+2026-12-04 08:30:33,364 [INFO] Avviso inviato
+2026-12-04 08:30:33,364 [WARNING] Avviso non inviato: mancano GMAIL_USER / AVVISI_EMAIL
+2026-12-04 08:30:33,365 [INFO] Nessun problema: nessun avviso
+2026-12-04 08:30:33,366 [INFO] Prova (dry_run / solo_*): nessun avviso
+2026-12-04 08:30:33,366 [INFO] Prova (dry_run / solo_*): nessun avviso
+2026-12-04 08:30:33,366 [INFO] Prova (dry_run / solo_*): nessun avviso
+2026-12-04 08:30:33,369 [WARNING] Instagram: prima immagine non generata (disco)
+2026-12-04 08:30:33,370 [WARNING] Instagram: pagina di iscrizione '/tmp/tmp5jemla0t/non-esiste.html' non trovata - niente prima immagine
+2026-12-04 08:30:35,483 [INFO] Instagram: prima immagine con la pagina di iscrizione (96 KB)
+2026-12-04 08:30:35,492 [WARNING] corsi.json non leggibile, nessun avviso corsi: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)
+2026-12-04 08:30:35,494 [INFO] 3 corsi in programma: ne annuncio i primi 2
+2026-12-04 08:30:35,494 [WARNING] voce 1 ignorata: servono 'titolo' e 'data_inizio' (AAAA-MM-GG)
+2026-12-04 08:30:35,494 [WARNING] voce 2 ignorata: servono 'titolo' e 'data_inizio' (AAAA-MM-GG)
+2026-12-04 08:30:35,496 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:30:35,496 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:30:35,496 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:30:35,496 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:30:35,497 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:30:35,497 [WARNING] voce 1 (Corso POCUS): 'ogni_settimane' deve essere un numero da 1 a 8; uso 1 (ogni settimana)
+2026-12-04 08:30:35,501 [WARNING] immagine 'locandine/corso uno.png' ignorata (file 'locandine/corso uno.png' troppo grande (0 KB, massimo 0 KB)): l'avviso esce senza locandina
+2026-12-04 08:30:35,501 [WARNING] immagine 'locandine/non_esiste.png' ignorata (file 'locandine/non_esiste.png' non trovato nel repo): l'avviso esce senza locandina
+2026-12-04 08:30:35,501 [WARNING] immagine '../segreto.png' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:30:35,502 [WARNING] immagine '/etc/passwd.png' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:30:35,502 [WARNING] immagine 'locandine/corso uno.exe' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:30:35,502 [WARNING] immagine 'javascript:alert(1)' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:30:35,503 [WARNING] immagine 'ftp://a/b.png' ignorata (file 'ftp://a/b.png' non trovato nel repo): l'avviso esce senza locandina
+2026-12-04 08:30:35,506 [ERROR]     post corso fallito: boom
+2026-12-04 08:30:35,506 [INFO] Facebook corsi: 0/1 post programmati
+2026-12-04 08:30:35,506 [INFO]     corso 'Corso base di ecografia' programmato per Fri 04/12 12:30 -> 1_2
+2026-12-04 08:30:35,506 [INFO] Facebook corsi: 1/1 post programmati
+2026-12-04 08:30:35,506 [WARNING]     locandina non caricata (upload fallito): post solo testo
+2026-12-04 08:30:35,506 [INFO]     corso 'Corso base di ecografia' programmato per Fri 04/12 12:30 -> 1_2
+2026-12-04 08:30:35,506 [INFO] Facebook corsi: 1/1 post programmati
+2026-12-04 08:30:35,507 [INFO]     corso 'Corso base di ecografia' programmato per Fri 04/12 12:30 -> 1_2
+2026-12-04 08:30:35,507 [INFO] Facebook corsi: 1/1 post programmati
+2026-12-04 08:30:35,508 [INFO] Telegram: inviati 4/4 messaggi al canale
+2026-12-04 08:30:35,510 [INFO] Telegram: inviati 3/3 messaggi al canale
+2026-12-04 08:30:35,513 [INFO] Email (prova a vuoto): anteprima in anteprima_digest.html, podcast podcast-s49-2026.mp4
+2026-12-04 08:30:35,514 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:30:35,514 [INFO] === Email: OK ===
+2026-12-04 08:30:35,516 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:30:35,516 [WARNING] Invio con il podcast fallito: riprovo senza allegato
+2026-12-04 08:30:35,516 [INFO] === Email: FALLITO ===
+2026-12-04 08:30:35,517 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:30:35,517 [INFO] === Email: OK ===
+2026-12-04 08:30:35,523 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:30:35,524 [ERROR] Email: non rimandata (boom)
+2026-12-04 08:30:35,524 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:30:35,527 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:30:35,527 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:30:35,533 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:30:35,534 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:30:35,536 [INFO] Instagram: pubblicato (3 diapositive) -> POST1
+2026-12-04 08:30:35,537 [ERROR] Instagram: pubblicazione fallita (HTTP 400: token scaduto)
+2026-12-04 08:30:35,538 [INFO] Instagram: pubblicato (10 diapositive) -> POST1
+2026-12-04 08:30:35,538 [ERROR] Instagram: pubblicazione fallita (Instagram ha rifiutato il contenuto (ERROR))
+2026-12-04 08:30:35,539 [INFO] Instagram: pubblicato (1 diapositive) -> POST1
+2026-12-04 08:30:36,121 [INFO] Instagram: niente da pubblicare
+2026-12-04 08:30:36,620 [INFO] Instagram (prova a vuoto): 1 diapositive e didascalia in /tmp/tmplceutimo/ig/
+2026-12-04 08:30:36,625 [WARNING] Instagram: IG_USER_ID, FB_PAGE_ID o token (IG_PAGE_TOKEN / FB_PAGE_TOKEN) mancanti - non pubblico
+2026-12-04 08:30:36,632 [ERROR] Instagram: Reel non pubblicato (creazione del contenitore: HTTP 400: token scaduto)
+2026-12-04 08:30:36,634 [INFO] Instagram: Reel pubblicato -> REEL1
+2026-12-04 08:30:36,635 [WARNING] Instagram: stato del contenitore CONT: {'status_code': 'ERROR'}
+2026-12-04 08:30:36,635 [WARNING] Instagram: Reel, elaborazione non riuscita (Instagram ha rifiutato il contenuto (ERROR)) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:30:36,635 [WARNING] Instagram: stato del contenitore CONT: {'status_code': 'ERROR'}
+2026-12-04 08:30:36,635 [WARNING] Instagram: Reel, elaborazione non riuscita (Instagram ha rifiutato il contenuto (ERROR)) - tentativo 2, riprovo tra 90 s
+2026-12-04 08:30:36,635 [WARNING] Instagram: stato del contenitore CONT: {'status_code': 'ERROR'}
+2026-12-04 08:30:36,635 [ERROR] Instagram: Reel non pubblicato (elaborazione: Instagram ha rifiutato il contenuto (ERROR))
+2026-12-04 08:30:40,629 [INFO] Instagram: Reel delle schede pronto (0.1 MB)
+2026-12-04 08:30:40,629 [ERROR] Instagram: Reel delle schede non creato (boom)
+2026-12-04 08:30:41,108 [INFO] Instagram (prova a vuoto): 1 diapositive e didascalia in /tmp/tmpu04nw1e3/ig/
+2026-12-04 08:30:43,616 [INFO] Instagram (prova a vuoto): Reel delle schede 0.1 MB in /tmp/tmpu04nw1e3/ig/reel-schede.mp4
+2026-12-04 08:30:46,667 [INFO] Instagram: Reel delle schede pronto (0.1 MB)
+2026-12-04 08:30:49,747 [INFO] Instagram (prova a vuoto): Reel del podcast 6 s, 0.1 MB in /tmp/tmpo42w_m3w/ig/reel-podcast.mp4
+2026-12-04 08:30:49,754 [INFO] Instagram: nessun video del podcast, niente Reel dell'estratto
+2026-12-04 08:30:49,754 [INFO] Instagram: nessun video del podcast, niente Reel dell'estratto
+2026-12-04 08:30:50,218 [ERROR] Instagram: pubblicazione fallita (HTTP 500)
+2026-12-04 08:30:50,218 [WARNING] Instagram: contenuto non ancora pronto - tentativo 1, riprovo tra 20 s
+2026-12-04 08:30:50,218 [WARNING] Instagram: contenuto non ancora pronto - tentativo 2, riprovo tra 20 s
+2026-12-04 08:30:50,218 [INFO] Instagram: pubblicato (2 diapositive) -> POST
+2026-12-04 08:30:50,219 [INFO] Instagram: riprovo il Reel prendendo il video da Facebook
+2026-12-04 08:30:50,219 [INFO] Instagram: Reel pubblicato -> POST
+2026-12-04 08:30:50,219 [WARNING] Instagram: contenuto non ancora pronto - tentativo 1, riprovo tra 20 s
+2026-12-04 08:30:50,219 [WARNING] Instagram: contenuto non ancora pronto - tentativo 2, riprovo tra 20 s
+2026-12-04 08:30:50,219 [WARNING] Instagram: contenuto non ancora pronto - tentativo 3, riprovo tra 20 s
+2026-12-04 08:30:50,219 [ERROR] Instagram: pubblicazione fallita (HTTP 400: {"error":{"message":"Media ID is not available","code":9007,"error_subcode":2207027}})
+2026-12-04 08:30:50,219 [ERROR] Instagram: Reel non pubblicato (caricamento del video: HTTP 400: token scaduto)
+2026-12-04 08:30:50,220 [WARNING] Instagram: stato del contenitore C1: {'status_code': 'FINISHED'}
+2026-12-04 08:30:50,220 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:30:50,220 [WARNING] Instagram: stato del contenitore C2: {'status_code': 'FINISHED'}
+2026-12-04 08:30:50,220 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 2, riprovo tra 90 s
+2026-12-04 08:30:50,220 [INFO] Instagram: Reel pubblicato -> REEL
+2026-12-04 08:30:50,220 [WARNING] Instagram: stato del contenitore C1: {'status_code': 'FINISHED'}
+2026-12-04 08:30:50,220 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: {"type":"ProcessingFailedError","message":"Request processing failed"}) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:30:50,220 [INFO] Instagram: Reel pubblicato -> REEL
+2026-12-04 08:30:50,221 [ERROR] Instagram: Reel non pubblicato (pubblicazione: HTTP 500)
+2026-12-04 08:30:50,221 [WARNING] Instagram: stato del contenitore C1: {'status_code': 'FINISHED'}
+2026-12-04 08:30:50,221 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:30:50,221 [WARNING] Instagram: stato del contenitore C2: {'status_code': 'FINISHED'}
+2026-12-04 08:30:50,221 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 2, riprovo tra 90 s
+2026-12-04 08:30:50,221 [WARNING] Instagram: stato del contenitore C3: {'status_code': 'FINISHED'}
+2026-12-04 08:30:50,221 [ERROR] Instagram: Reel non pubblicato (caricamento del video: HTTP 400: ProcessingFailedError)
+2026-12-04 08:31:43,892 [INFO] LinkedIn (prova a vuoto): podcast completo; titolo e testo in /tmp/tmpqthw35lr/
+2026-12-04 08:31:43,895 [INFO] LinkedIn: LINKEDIN_TOKEN / LINKEDIN_AUTORE mancanti - non pubblico
+2026-12-04 08:31:43,898 [INFO] LinkedIn: video pubblicato -> urn:li:share:9 (0.0 MB)
+2026-12-04 08:31:44,393 [INFO] PubMed ESearch: 2 hit in 7 giorni, PMID recuperati 2
+2026-12-04 08:31:44,394 [INFO] Claude filtra 4 candidati -> 8 in graduatoria, 5 pubblicati
+2026-12-04 08:31:44,394 [ERROR] Filtro Claude fallito (Anthropic API unavailable); si procede con il fallback per data
+2026-12-04 08:31:44,394 [ERROR] Nessun articolo validato come POCUS: invio da annullare
+2026-12-04 08:31:44,395 [INFO] Claude filtra 4 candidati -> 8 in graduatoria, 5 pubblicati
+2026-12-04 08:31:44,395 [INFO]     [10000000] ecografia polmonare -- POCUS
+2026-12-04 08:31:44,395 [INFO] Composizione: 0 da riviste ecografia/urgenza su 1
+2026-12-04 08:31:44,395 [INFO] Selezione finale: 1 articoli
+2026-12-04 08:31:44,395 [INFO] Claude filtra 4 candidati -> 8 in graduatoria, 5 pubblicati
+2026-12-04 08:31:44,395 [INFO]     [10000001] ecografia vascolare -- POCUS
+2026-12-04 08:31:44,395 [INFO] Composizione: 0 da riviste ecografia/urgenza su 1
+2026-12-04 08:31:44,396 [INFO] Selezione finale: 1 articoli
+2026-12-04 08:31:44,401 [WARNING] Podcast: il video e' ancora in elaborazione su Facebook (stato 'processing'): non verificato
+2026-12-04 08:31:44,408 [WARNING] Podcast: durata del video su Facebook non leggibile (rete)
+2026-12-04 08:31:44,413 [INFO] Podcast: video su Facebook controllato (144 s su 144 s)
+2026-12-04 08:31:44,414 [WARNING] Podcast: durata del video su Facebook non leggibile (rete)
+2026-12-04 08:31:44,421 [WARNING] Podcast mp4 non allegabile: 2.0 MB (+ 0.0 MB di schede), massimo 1 MB per il podcast e 17 in tutto
+2026-12-04 08:31:44,421 [WARNING] Podcast mp4 non allegabile: 2.0 MB (+ 1.0 MB di schede), massimo 15 MB per il podcast e 2.2 in tutto
+2026-12-04 08:31:44,421 [WARNING] Podcast mp4 non allegabile: 2.0 MB (+ 0.0 MB di schede), massimo 1 MB per il podcast e 1 in tutto
+2026-12-04 08:31:44,421 [WARNING] Podcast mp3 non allegabile: 0.5 MB (+ 1.0 MB di schede), massimo 1 MB per il podcast e 1 in tutto
+2026-12-04 08:31:44,424 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:31:44,424 [INFO] === Destinatari: 1 ===
+2026-12-04 08:31:44,425 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:31:44,425 [INFO] Generazione schede PNG...
+2026-12-04 08:31:44,429 [INFO] === Email: OK ===
+2026-12-04 08:31:44,429 [INFO] === Telegram: OK ===
+2026-12-04 08:31:44,431 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:31:44,431 [INFO] === Destinatari: 1 ===
+2026-12-04 08:31:44,431 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:31:44,431 [INFO] Generazione schede PNG...
+2026-12-04 08:31:44,432 [INFO] === Email: OK ===
+2026-12-04 08:31:44,432 [INFO] === Telegram: OK ===
+2026-12-04 08:31:44,435 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:31:44,435 [INFO] === Destinatari: 1 ===
+2026-12-04 08:31:44,435 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:31:44,435 [INFO] Generazione schede PNG...
+2026-12-04 08:31:44,436 [WARNING] Invio con il podcast fallito: riprovo senza allegato
+2026-12-04 08:31:44,436 [INFO] === Email: OK ===
+2026-12-04 08:31:44,436 [INFO] === Telegram: OK ===
+2026-12-04 08:31:44,438 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:31:44,438 [WARNING] === MODALITA' SOLO PODCAST: la mail col podcast va solo a AVVISI_EMAIL, niente iscritti, Telegram o social ===
+2026-12-04 08:31:44,438 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:31:44,439 [INFO] Generazione schede PNG...
+2026-12-04 08:31:44,439 [ERROR] Solo podcast: podcast non generato (vedi le righe 'Podcast' e 'Gemini')
+2026-12-04 08:31:44,441 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:31:44,441 [WARNING] === MODALITA' SOLO PODCAST: la mail col podcast va solo a AVVISI_EMAIL, niente iscritti, Telegram o social ===
+2026-12-04 08:31:44,441 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:31:44,442 [INFO] Generazione schede PNG...
+2026-12-04 08:31:44,442 [INFO] === Solo podcast: mail di prova inviata ===
+2026-12-04 08:31:44,444 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:31:44,444 [WARNING] === MODALITA' SOLO PODCAST: la mail col podcast va solo a GMAIL_USER, niente iscritti, Telegram o social ===
+2026-12-04 08:31:44,445 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:31:44,445 [INFO] Generazione schede PNG...
+2026-12-04 08:31:44,445 [INFO] === Solo podcast: mail di prova inviata ===
+2026-12-04 08:31:44,446 [WARNING] Podcast non generato (boom): la newsletter parte senza
+2026-12-04 08:31:44,446 [INFO] Generazione del podcast (al massimo 25 minuti)...
+2026-12-04 08:31:44,447 [INFO] Podcast pronto in 0 minuti: /tmp/tmp_40o85d0/p.mp4
+2026-12-04 08:31:44,447 [WARNING] Podcast non generato: manca il secret GEMINI_API_KEY
+2026-12-04 08:31:44,448 [WARNING] Podcast non allegato (/non/esiste.mp4): [Errno 2] No such file or directory: '/non/esiste.mp4'
+2026-12-04 08:31:44,448 [ERROR] Invio SMTP fallito (465/SSL, fase: connessione): name 'smtplib' is not defined
+2026-12-04 08:31:44,450 [ERROR] Invio SMTP fallito (465/SSL, fase: connessione): name 'smtplib' is not defined
+2026-12-04 08:31:44,451 [ERROR] Invio SMTP fallito (465/SSL, fase: connessione): name 'smtplib' is not defined
+2026-12-04 08:31:44,456 [INFO] Facebook (prova a vuoto): Reel schede, stesso video di Instagram; descrizione in /tmp/tmprdzxzeup/
+2026-12-04 08:31:44,457 [WARNING] Facebook: FB_PAGE_ID o FB_PAGE_TOKEN mancanti - Reel non pubblicato
+2026-12-04 08:31:44,459 [WARNING] Facebook: Reel ancora in elaborazione dopo 0 s (stato ''): controllare sulla Pagina
+2026-12-04 08:31:44,460 [INFO] Facebook: Reel pubblicato -> V1
+2026-12-04 08:31:44,461 [ERROR] Facebook: Reel non pubblicato (HTTP 400)
+2026-12-04 08:31:44,462 [WARNING] Facebook: Reel ancora in elaborazione dopo 300 s (stato ''): controllare sulla Pagina
+2026-12-04 08:31:44,462 [INFO] Facebook: Reel pubblicato -> V
+2026-12-04 08:31:44,466 [INFO] Facebook: Reel pubblicato -> V1
+2026-12-04 08:31:44,467 [ERROR] Facebook: Reel non pubblicato (Facebook ha rifiutato il video (stato error) )
+2026-12-04 08:31:44,468 [WARNING] Facebook: Reel di 91 s fuori dai limiti (3-90 s) - non pubblicato
+2026-12-04 08:31:44,469 [WARNING] Facebook: Reel di 2 s fuori dai limiti (3-90 s) - non pubblicato
+2026-12-04 08:31:44,473 [INFO] Instagram: riprovo il Reel facendo scaricare il video da un indirizzo pubblico (GitHub)
+2026-12-04 08:31:44,476 [INFO] Instagram: riprovo il Reel facendo scaricare il video da un indirizzo pubblico (GitHub)
+2026-12-04 08:31:44,479 [ERROR] Instagram: Reel non pubblicato (video su GitHub: HTTP 403: Resource not accessible)
+2026-12-04 08:31:44,490 [INFO]   corsa 3: prova o altra settimana, la salto
+2026-12-04 08:31:44,491 [INFO] Corsa da ripubblicare: 2 (settimana 47/2026, 1 articoli)
+2026-12-04 08:31:44,494 [INFO] === Ripubblicazione: ig_schede ===
+2026-12-04 08:31:44,495 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:31:44,506 [INFO]   corsa 3: la mail e' gia' partita, la salto
+2026-12-04 08:31:44,507 [INFO] Corsa da ripubblicare: 2 (settimana 47/2026, 1 articoli)
+2026-12-04 08:31:44,511 [INFO] Corsa da ripubblicare: 2 (settimana 47/2026, 1 articoli)
+2026-12-04 08:31:44,515 [INFO]   corsa 3: la mail e' gia' partita, la salto
+2026-12-04 08:31:44,520 [INFO] Instagram: Reel del podcast pronto (80 s, 0.0 MB)
+2026-12-04 08:31:44,521 [INFO] Instagram: Reel delle schede pronto (0.0 MB)
+2026-12-04 08:31:47,084 [INFO] Instagram: prima immagine con la pagina di iscrizione (252 KB)
+2026-12-04 08:31:47,767 [INFO] Instagram (prova a vuoto): 4 diapositive e didascalia in /tmp/tmpkbmov_3u/instagram/
+2026-12-04 08:31:50,459 [INFO] Instagram: prima immagine con la pagina di iscrizione (252 KB)
+2026-12-04 08:31:51,208 [INFO] Instagram (prova a vuoto): 4 diapositive e didascalia in /tmp/tmpkbmov_3u/instagram/
+2026-12-04 08:31:51,710 [INFO] Instagram: non configurato (IG_USER_ID / FB_PAGE_ID / IG_PAGE_TOKEN) - salto
+2026-12-04 08:31:51,711 [INFO] Telegram: podcast inviato (mp4, 0.0 MB)
+2026-12-04 08:31:51,711 [INFO] Telegram: podcast inviato (mp4, 0.0 MB)
+2026-12-04 08:31:51,712 [WARNING] Telegram: TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID mancanti - podcast non inviato
+2026-12-04 08:31:51,712 [WARNING] Telegram: podcast mp4 non inviato (HTTP 413 Request Entity Too Large)
+2026-12-04 08:31:51,713 [INFO] Telegram: podcast inviato (mp3, 0.0 MB)
+2026-12-04 08:31:51,723 [INFO] X: post pubblicato -> T1
+2026-12-04 08:31:51,725 [ERROR] X: post non pubblicato (HTTP 402: CreditsDepleted)
+2026-12-04 08:31:51,732 [INFO] X: post pubblicato -> T1
+2026-12-04 08:31:51,738 [ERROR] X: post non pubblicato (X ha rifiutato il video: {'code': 1})
+2026-12-04 08:31:51,741 [INFO] X (prova a vuoto): post con il Reel, testo in /tmp/tmphctye9u2/testo-x.txt
+2026-12-04 08:31:51,742 [INFO] X: chiavi mancanti (X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET) - non pubblico
+2026-12-04 08:31:51,743 [ERROR] X: post non pubblicato (boom)
+2026-12-04 08:31:51,744 [INFO] YouTube (prova a vuoto): schede, stesso video di Instagram; titolo e descrizione in /tmp/tmpxnv7762u/
+2026-12-04 08:31:51,748 [INFO] YouTube: video pubblicato -> https://youtu.be/VID1 (0.0 MB)
+2026-12-04 08:31:51,754 [INFO] YouTube: YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN mancanti - non pubblico
+2026-12-04 08:33:14,509 [WARNING] Archivio non scritto: [Errno 2] No such file or directory: '/proc/vietato'
+2026-12-04 08:33:14,510 [INFO] Archivio scritto in /tmp/tmpilk0pdgf/digest-s07-2026.json
+2026-12-04 08:33:14,515 [INFO] Avviso inviato
+2026-12-04 08:33:14,517 [INFO] Avviso inviato
+2026-12-04 08:33:14,518 [WARNING] Avviso non inviato: rete
+2026-12-04 08:33:14,519 [INFO] Avviso inviato
+2026-12-04 08:33:14,519 [WARNING] Avviso non inviato: mancano GMAIL_USER / AVVISI_EMAIL
+2026-12-04 08:33:14,520 [INFO] Nessun problema: nessun avviso
+2026-12-04 08:33:14,522 [INFO] Prova (dry_run / solo_*): nessun avviso
+2026-12-04 08:33:14,522 [INFO] Prova (dry_run / solo_*): nessun avviso
+2026-12-04 08:33:14,523 [INFO] Prova (dry_run / solo_*): nessun avviso
+2026-12-04 08:33:14,527 [WARNING] Instagram: prima immagine non generata (disco)
+2026-12-04 08:33:14,528 [WARNING] Instagram: pagina di iscrizione '/tmp/tmpjdpm79sc/non-esiste.html' non trovata - niente prima immagine
+2026-12-04 08:33:15,878 [INFO] Instagram: prima immagine con la pagina di iscrizione (96 KB)
+2026-12-04 08:33:15,888 [WARNING] corsi.json non leggibile, nessun avviso corsi: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)
+2026-12-04 08:33:15,891 [INFO] 3 corsi in programma: ne annuncio i primi 2
+2026-12-04 08:33:15,892 [WARNING] voce 1 ignorata: servono 'titolo' e 'data_inizio' (AAAA-MM-GG)
+2026-12-04 08:33:15,892 [WARNING] voce 2 ignorata: servono 'titolo' e 'data_inizio' (AAAA-MM-GG)
+2026-12-04 08:33:15,894 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:33:15,894 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:33:15,895 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:33:15,895 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:33:15,896 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:33:15,896 [WARNING] voce 1 (Corso POCUS): 'ogni_settimane' deve essere un numero da 1 a 8; uso 1 (ogni settimana)
+2026-12-04 08:33:15,901 [WARNING] immagine 'locandine/corso uno.png' ignorata (file 'locandine/corso uno.png' troppo grande (0 KB, massimo 0 KB)): l'avviso esce senza locandina
+2026-12-04 08:33:15,901 [WARNING] immagine 'locandine/non_esiste.png' ignorata (file 'locandine/non_esiste.png' non trovato nel repo): l'avviso esce senza locandina
+2026-12-04 08:33:15,902 [WARNING] immagine '../segreto.png' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:33:15,902 [WARNING] immagine '/etc/passwd.png' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:33:15,903 [WARNING] immagine 'locandine/corso uno.exe' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:33:15,903 [WARNING] immagine 'javascript:alert(1)' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:33:15,904 [WARNING] immagine 'ftp://a/b.png' ignorata (file 'ftp://a/b.png' non trovato nel repo): l'avviso esce senza locandina
+2026-12-04 08:33:15,908 [ERROR]     post corso fallito: boom
+2026-12-04 08:33:15,908 [INFO] Facebook corsi: 0/1 post programmati
+2026-12-04 08:33:15,909 [INFO]     corso 'Corso base di ecografia' programmato per Fri 04/12 12:30 -> 1_2
+2026-12-04 08:33:15,909 [INFO] Facebook corsi: 1/1 post programmati
+2026-12-04 08:33:15,909 [WARNING]     locandina non caricata (upload fallito): post solo testo
+2026-12-04 08:33:15,909 [INFO]     corso 'Corso base di ecografia' programmato per Fri 04/12 12:30 -> 1_2
+2026-12-04 08:33:15,909 [INFO] Facebook corsi: 1/1 post programmati
+2026-12-04 08:33:15,909 [INFO]     corso 'Corso base di ecografia' programmato per Fri 04/12 12:30 -> 1_2
+2026-12-04 08:33:15,909 [INFO] Facebook corsi: 1/1 post programmati
+2026-12-04 08:33:15,911 [INFO] Telegram: inviati 4/4 messaggi al canale
+2026-12-04 08:33:15,913 [INFO] Telegram: inviati 3/3 messaggi al canale
+2026-12-04 08:33:15,916 [INFO] Email (prova a vuoto): anteprima in anteprima_digest.html, podcast podcast-s49-2026.mp4
+2026-12-04 08:33:15,918 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:33:15,919 [INFO] === Email: OK ===
+2026-12-04 08:33:15,921 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:33:15,921 [WARNING] Invio con il podcast fallito: riprovo senza allegato
+2026-12-04 08:33:15,921 [INFO] === Email: FALLITO ===
+2026-12-04 08:33:15,922 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:33:15,922 [INFO] === Email: OK ===
+2026-12-04 08:33:15,933 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:33:15,934 [ERROR] Email: non rimandata (boom)
+2026-12-04 08:33:15,934 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:33:15,937 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:33:15,937 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:33:15,940 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:33:15,940 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:33:15,943 [INFO] Instagram: pubblicato (3 diapositive) -> POST1
+2026-12-04 08:33:15,943 [ERROR] Instagram: pubblicazione fallita (HTTP 400: token scaduto)
+2026-12-04 08:33:15,945 [INFO] Instagram: pubblicato (10 diapositive) -> POST1
+2026-12-04 08:33:15,946 [ERROR] Instagram: pubblicazione fallita (Instagram ha rifiutato il contenuto (ERROR))
+2026-12-04 08:33:15,947 [INFO] Instagram: pubblicato (1 diapositive) -> POST1
+2026-12-04 08:33:16,537 [INFO] Instagram: niente da pubblicare
+2026-12-04 08:33:16,981 [INFO] Instagram (prova a vuoto): 1 diapositive e didascalia in /tmp/tmp7qx0nvv_/ig/
+2026-12-04 08:33:16,986 [WARNING] Instagram: IG_USER_ID, FB_PAGE_ID o token (IG_PAGE_TOKEN / FB_PAGE_TOKEN) mancanti - non pubblico
+2026-12-04 08:33:16,993 [ERROR] Instagram: Reel non pubblicato (creazione del contenitore: HTTP 400: token scaduto)
+2026-12-04 08:33:16,995 [INFO] Instagram: Reel pubblicato -> REEL1
+2026-12-04 08:33:16,996 [WARNING] Instagram: stato del contenitore CONT: {'status_code': 'ERROR'}
+2026-12-04 08:33:16,996 [WARNING] Instagram: Reel, elaborazione non riuscita (Instagram ha rifiutato il contenuto (ERROR)) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:33:16,996 [WARNING] Instagram: stato del contenitore CONT: {'status_code': 'ERROR'}
+2026-12-04 08:33:16,997 [WARNING] Instagram: Reel, elaborazione non riuscita (Instagram ha rifiutato il contenuto (ERROR)) - tentativo 2, riprovo tra 90 s
+2026-12-04 08:33:16,997 [WARNING] Instagram: stato del contenitore CONT: {'status_code': 'ERROR'}
+2026-12-04 08:33:16,997 [ERROR] Instagram: Reel non pubblicato (elaborazione: Instagram ha rifiutato il contenuto (ERROR))
+2026-12-04 08:33:21,351 [INFO] Instagram: Reel delle schede pronto (0.1 MB)
+2026-12-04 08:33:21,352 [ERROR] Instagram: Reel delle schede non creato (boom)
+2026-12-04 08:33:21,846 [INFO] Instagram (prova a vuoto): 1 diapositive e didascalia in /tmp/tmp64vq3_i2/ig/
+2026-12-04 08:33:24,708 [INFO] Instagram (prova a vuoto): Reel delle schede 0.1 MB in /tmp/tmp64vq3_i2/ig/reel-schede.mp4
+2026-12-04 08:33:28,121 [INFO] Instagram: Reel delle schede pronto (0.1 MB)
+2026-12-04 08:33:31,491 [INFO] Instagram (prova a vuoto): Reel del podcast 6 s, 0.1 MB in /tmp/tmp5_ltzajn/ig/reel-podcast.mp4
+2026-12-04 08:33:31,498 [INFO] Instagram: nessun video del podcast, niente Reel dell'estratto
+2026-12-04 08:33:31,498 [INFO] Instagram: nessun video del podcast, niente Reel dell'estratto
+2026-12-04 08:33:32,011 [ERROR] Instagram: pubblicazione fallita (HTTP 500)
+2026-12-04 08:33:32,011 [WARNING] Instagram: contenuto non ancora pronto - tentativo 1, riprovo tra 20 s
+2026-12-04 08:33:32,011 [WARNING] Instagram: contenuto non ancora pronto - tentativo 2, riprovo tra 20 s
+2026-12-04 08:33:32,012 [INFO] Instagram: pubblicato (2 diapositive) -> POST
+2026-12-04 08:33:32,012 [INFO] Instagram: riprovo il Reel prendendo il video da Facebook
+2026-12-04 08:33:32,012 [INFO] Instagram: Reel pubblicato -> POST
+2026-12-04 08:33:32,012 [WARNING] Instagram: contenuto non ancora pronto - tentativo 1, riprovo tra 20 s
+2026-12-04 08:33:32,012 [WARNING] Instagram: contenuto non ancora pronto - tentativo 2, riprovo tra 20 s
+2026-12-04 08:33:32,012 [WARNING] Instagram: contenuto non ancora pronto - tentativo 3, riprovo tra 20 s
+2026-12-04 08:33:32,012 [ERROR] Instagram: pubblicazione fallita (HTTP 400: {"error":{"message":"Media ID is not available","code":9007,"error_subcode":2207027}})
+2026-12-04 08:33:32,013 [ERROR] Instagram: Reel non pubblicato (caricamento del video: HTTP 400: token scaduto)
+2026-12-04 08:33:32,013 [WARNING] Instagram: stato del contenitore C1: {'status_code': 'FINISHED'}
+2026-12-04 08:33:32,013 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:33:32,013 [WARNING] Instagram: stato del contenitore C2: {'status_code': 'FINISHED'}
+2026-12-04 08:33:32,013 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 2, riprovo tra 90 s
+2026-12-04 08:33:32,013 [INFO] Instagram: Reel pubblicato -> REEL
+2026-12-04 08:33:32,013 [WARNING] Instagram: stato del contenitore C1: {'status_code': 'FINISHED'}
+2026-12-04 08:33:32,013 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: {"type":"ProcessingFailedError","message":"Request processing failed"}) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:33:32,014 [INFO] Instagram: Reel pubblicato -> REEL
+2026-12-04 08:33:32,014 [ERROR] Instagram: Reel non pubblicato (pubblicazione: HTTP 500)
+2026-12-04 08:33:32,014 [WARNING] Instagram: stato del contenitore C1: {'status_code': 'FINISHED'}
+2026-12-04 08:33:32,014 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:33:32,014 [WARNING] Instagram: stato del contenitore C2: {'status_code': 'FINISHED'}
+2026-12-04 08:33:32,014 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 2, riprovo tra 90 s
+2026-12-04 08:33:32,014 [WARNING] Instagram: stato del contenitore C3: {'status_code': 'FINISHED'}
+2026-12-04 08:33:32,015 [ERROR] Instagram: Reel non pubblicato (caricamento del video: HTTP 400: ProcessingFailedError)
+2026-12-04 08:34:29,616 [INFO] LinkedIn (prova a vuoto): podcast completo; titolo e testo in /tmp/tmptbfa2hle/
+2026-12-04 08:34:29,621 [INFO] LinkedIn: LINKEDIN_TOKEN / LINKEDIN_AUTORE mancanti - non pubblico
+2026-12-04 08:34:29,626 [INFO] LinkedIn: video pubblicato -> urn:li:share:9 (0.0 MB)
+2026-12-04 08:34:30,181 [INFO] PubMed ESearch: 2 hit in 7 giorni, PMID recuperati 2
+2026-12-04 08:34:30,182 [INFO] Claude filtra 4 candidati -> 8 in graduatoria, 5 pubblicati
+2026-12-04 08:34:30,182 [ERROR] Filtro Claude fallito (Anthropic API unavailable); si procede con il fallback per data
+2026-12-04 08:34:30,182 [ERROR] Nessun articolo validato come POCUS: invio da annullare
+2026-12-04 08:34:30,182 [INFO] Claude filtra 4 candidati -> 8 in graduatoria, 5 pubblicati
+2026-12-04 08:34:30,182 [INFO]     [10000000] ecografia polmonare -- POCUS
+2026-12-04 08:34:30,182 [INFO] Composizione: 0 da riviste ecografia/urgenza su 1
+2026-12-04 08:34:30,182 [INFO] Selezione finale: 1 articoli
+2026-12-04 08:34:30,183 [INFO] Claude filtra 4 candidati -> 8 in graduatoria, 5 pubblicati
+2026-12-04 08:34:30,183 [INFO]     [10000001] ecografia vascolare -- POCUS
+2026-12-04 08:34:30,183 [INFO] Composizione: 0 da riviste ecografia/urgenza su 1
+2026-12-04 08:34:30,183 [INFO] Selezione finale: 1 articoli
+2026-12-04 08:34:30,186 [WARNING] Podcast: il video e' ancora in elaborazione su Facebook (stato 'processing'): non verificato
+2026-12-04 08:34:30,191 [WARNING] Podcast: durata del video su Facebook non leggibile (rete)
+2026-12-04 08:34:30,194 [INFO] Podcast: video su Facebook controllato (144 s su 144 s)
+2026-12-04 08:34:30,194 [WARNING] Podcast: durata del video su Facebook non leggibile (rete)
+2026-12-04 08:34:30,202 [WARNING] Podcast mp4 non allegabile: 2.0 MB (+ 0.0 MB di schede), massimo 1 MB per il podcast e 17 in tutto
+2026-12-04 08:34:30,202 [WARNING] Podcast mp4 non allegabile: 2.0 MB (+ 1.0 MB di schede), massimo 15 MB per il podcast e 2.2 in tutto
+2026-12-04 08:34:30,202 [WARNING] Podcast mp4 non allegabile: 2.0 MB (+ 0.0 MB di schede), massimo 1 MB per il podcast e 1 in tutto
+2026-12-04 08:34:30,202 [WARNING] Podcast mp3 non allegabile: 0.5 MB (+ 1.0 MB di schede), massimo 1 MB per il podcast e 1 in tutto
+2026-12-04 08:34:30,204 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:34:30,204 [INFO] === Destinatari: 1 ===
+2026-12-04 08:34:30,204 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:34:30,204 [INFO] Generazione schede PNG...
+2026-12-04 08:34:30,205 [INFO] === Email: OK ===
+2026-12-04 08:34:30,205 [INFO] === Telegram: OK ===
+2026-12-04 08:34:30,207 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:34:30,207 [INFO] === Destinatari: 1 ===
+2026-12-04 08:34:30,207 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:34:30,207 [INFO] Generazione schede PNG...
+2026-12-04 08:34:30,208 [INFO] === Email: OK ===
+2026-12-04 08:34:30,208 [INFO] === Telegram: OK ===
+2026-12-04 08:34:30,210 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:34:30,210 [INFO] === Destinatari: 1 ===
+2026-12-04 08:34:30,210 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:34:30,210 [INFO] Generazione schede PNG...
+2026-12-04 08:34:30,210 [WARNING] Invio con il podcast fallito: riprovo senza allegato
+2026-12-04 08:34:30,211 [INFO] === Email: OK ===
+2026-12-04 08:34:30,211 [INFO] === Telegram: OK ===
+2026-12-04 08:34:30,212 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:34:30,212 [WARNING] === MODALITA' SOLO PODCAST: la mail col podcast va solo a AVVISI_EMAIL, niente iscritti, Telegram o social ===
+2026-12-04 08:34:30,213 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:34:30,213 [INFO] Generazione schede PNG...
+2026-12-04 08:34:30,213 [ERROR] Solo podcast: podcast non generato (vedi le righe 'Podcast' e 'Gemini')
+2026-12-04 08:34:30,214 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:34:30,214 [WARNING] === MODALITA' SOLO PODCAST: la mail col podcast va solo a AVVISI_EMAIL, niente iscritti, Telegram o social ===
+2026-12-04 08:34:30,214 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:34:30,215 [INFO] Generazione schede PNG...
+2026-12-04 08:34:30,215 [INFO] === Solo podcast: mail di prova inviata ===
+2026-12-04 08:34:30,217 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:34:30,217 [WARNING] === MODALITA' SOLO PODCAST: la mail col podcast va solo a GMAIL_USER, niente iscritti, Telegram o social ===
+2026-12-04 08:34:30,217 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:34:30,217 [INFO] Generazione schede PNG...
+2026-12-04 08:34:30,217 [INFO] === Solo podcast: mail di prova inviata ===
+2026-12-04 08:34:30,218 [WARNING] Podcast non generato (boom): la newsletter parte senza
+2026-12-04 08:34:30,218 [INFO] Generazione del podcast (al massimo 25 minuti)...
+2026-12-04 08:34:30,218 [INFO] Podcast pronto in 0 minuti: /tmp/tmp9leotc_k/p.mp4
+2026-12-04 08:34:30,219 [WARNING] Podcast non generato: manca il secret GEMINI_API_KEY
+2026-12-04 08:34:30,219 [WARNING] Podcast non allegato (/non/esiste.mp4): [Errno 2] No such file or directory: '/non/esiste.mp4'
+2026-12-04 08:34:30,219 [ERROR] Invio SMTP fallito (465/SSL, fase: connessione): name 'smtplib' is not defined
+2026-12-04 08:34:30,221 [ERROR] Invio SMTP fallito (465/SSL, fase: connessione): name 'smtplib' is not defined
+2026-12-04 08:34:30,223 [ERROR] Invio SMTP fallito (465/SSL, fase: connessione): name 'smtplib' is not defined
+2026-12-04 08:34:30,227 [INFO] Facebook (prova a vuoto): Reel schede, stesso video di Instagram; descrizione in /tmp/tmpxo3bp122/
+2026-12-04 08:34:30,228 [WARNING] Facebook: FB_PAGE_ID o FB_PAGE_TOKEN mancanti - Reel non pubblicato
+2026-12-04 08:34:30,230 [WARNING] Facebook: Reel ancora in elaborazione dopo 0 s (stato ''): controllare sulla Pagina
+2026-12-04 08:34:30,231 [INFO] Facebook: Reel pubblicato -> V1
+2026-12-04 08:34:30,231 [ERROR] Facebook: Reel non pubblicato (HTTP 400)
+2026-12-04 08:34:30,232 [WARNING] Facebook: Reel ancora in elaborazione dopo 300 s (stato ''): controllare sulla Pagina
+2026-12-04 08:34:30,233 [INFO] Facebook: Reel pubblicato -> V
+2026-12-04 08:34:30,235 [INFO] Facebook: Reel pubblicato -> V1
+2026-12-04 08:34:30,236 [ERROR] Facebook: Reel non pubblicato (Facebook ha rifiutato il video (stato error) )
+2026-12-04 08:34:30,237 [WARNING] Facebook: Reel di 91 s fuori dai limiti (3-90 s) - non pubblicato
+2026-12-04 08:34:30,237 [WARNING] Facebook: Reel di 2 s fuori dai limiti (3-90 s) - non pubblicato
+2026-12-04 08:34:30,240 [INFO] Instagram: riprovo il Reel facendo scaricare il video da un indirizzo pubblico (GitHub)
+2026-12-04 08:34:30,247 [INFO] Instagram: riprovo il Reel facendo scaricare il video da un indirizzo pubblico (GitHub)
+2026-12-04 08:34:30,250 [ERROR] Instagram: Reel non pubblicato (video su GitHub: HTTP 403: Resource not accessible)
+2026-12-04 08:34:30,260 [INFO]   corsa 3: prova o altra settimana, la salto
+2026-12-04 08:34:30,261 [INFO] Corsa da ripubblicare: 2 (settimana 47/2026, 1 articoli)
+2026-12-04 08:34:30,265 [INFO] === Ripubblicazione: ig_schede ===
+2026-12-04 08:34:30,266 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:34:30,280 [INFO]   corsa 3: la mail e' gia' partita, la salto
+2026-12-04 08:34:30,281 [INFO] Corsa da ripubblicare: 2 (settimana 47/2026, 1 articoli)
+2026-12-04 08:34:30,287 [INFO] Corsa da ripubblicare: 2 (settimana 47/2026, 1 articoli)
+2026-12-04 08:34:30,291 [INFO]   corsa 3: la mail e' gia' partita, la salto
+2026-12-04 08:34:30,294 [INFO] Instagram: Reel del podcast pronto (80 s, 0.0 MB)
+2026-12-04 08:34:30,295 [INFO] Instagram: Reel delle schede pronto (0.0 MB)
+2026-12-04 08:34:32,928 [INFO] Instagram: prima immagine con la pagina di iscrizione (252 KB)
+2026-12-04 08:34:33,722 [INFO] Instagram (prova a vuoto): 4 diapositive e didascalia in /tmp/tmpl9b32kz4/instagram/
+2026-12-04 08:34:36,523 [INFO] Instagram: prima immagine con la pagina di iscrizione (252 KB)
+2026-12-04 08:34:37,341 [INFO] Instagram (prova a vuoto): 4 diapositive e didascalia in /tmp/tmpl9b32kz4/instagram/
+2026-12-04 08:34:37,849 [INFO] Instagram: non configurato (IG_USER_ID / FB_PAGE_ID / IG_PAGE_TOKEN) - salto
+2026-12-04 08:34:37,850 [INFO] Telegram: podcast inviato (mp4, 0.0 MB)
+2026-12-04 08:34:37,851 [INFO] Telegram: podcast inviato (mp4, 0.0 MB)
+2026-12-04 08:34:37,851 [WARNING] Telegram: TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID mancanti - podcast non inviato
+2026-12-04 08:34:37,852 [WARNING] Telegram: podcast mp4 non inviato (HTTP 413 Request Entity Too Large)
+2026-12-04 08:34:37,852 [INFO] Telegram: podcast inviato (mp3, 0.0 MB)
+2026-12-04 08:34:37,863 [INFO] X: post pubblicato -> T1
+2026-12-04 08:34:37,865 [ERROR] X: post non pubblicato (HTTP 402: CreditsDepleted)
+2026-12-04 08:34:37,873 [INFO] X: post pubblicato -> T1
+2026-12-04 08:34:37,880 [ERROR] X: post non pubblicato (X ha rifiutato il video: {'code': 1})
+2026-12-04 08:34:37,883 [INFO] X (prova a vuoto): post con il Reel, testo in /tmp/tmp9mvtccyg/testo-x.txt
+2026-12-04 08:34:37,884 [INFO] X: chiavi mancanti (X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET) - non pubblico
+2026-12-04 08:34:37,885 [ERROR] X: post non pubblicato (boom)
+2026-12-04 08:34:37,886 [INFO] YouTube (prova a vuoto): schede, stesso video di Instagram; titolo e descrizione in /tmp/tmprobp2cyd/
+2026-12-04 08:34:37,890 [INFO] YouTube: video pubblicato -> https://youtu.be/VID1 (0.0 MB)
+2026-12-04 08:34:37,896 [INFO] YouTube: YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN mancanti - non pubblico
+2026-12-04 08:34:42,437 [ERROR] Invio SMTP fallito (465/SSL, fase: connessione): name 'smtplib' is not defined
+2026-12-04 08:34:45,937 [WARNING] Archivio non scritto: [Errno 2] No such file or directory: '/proc/vietato'
+2026-12-04 08:34:45,937 [INFO] Archivio scritto in /tmp/tmp45iskkhm/digest-s07-2026.json
+2026-12-04 08:34:45,943 [INFO] Avviso inviato
+2026-12-04 08:34:45,944 [INFO] Avviso inviato
+2026-12-04 08:34:45,945 [WARNING] Avviso non inviato: rete
+2026-12-04 08:34:45,947 [INFO] Avviso inviato
+2026-12-04 08:34:45,947 [WARNING] Avviso non inviato: mancano GMAIL_USER / AVVISI_EMAIL
+2026-12-04 08:34:45,948 [INFO] Nessun problema: nessun avviso
+2026-12-04 08:34:45,950 [INFO] Prova (dry_run / solo_*): nessun avviso
+2026-12-04 08:34:45,951 [INFO] Prova (dry_run / solo_*): nessun avviso
+2026-12-04 08:34:45,951 [INFO] Prova (dry_run / solo_*): nessun avviso
+2026-12-04 08:34:45,956 [WARNING] Instagram: prima immagine non generata (disco)
+2026-12-04 08:34:45,957 [WARNING] Instagram: pagina di iscrizione '/tmp/tmph_c_6tyz/non-esiste.html' non trovata - niente prima immagine
+2026-12-04 08:34:47,354 [INFO] Instagram: prima immagine con la pagina di iscrizione (96 KB)
+2026-12-04 08:34:47,363 [WARNING] corsi.json non leggibile, nessun avviso corsi: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)
+2026-12-04 08:34:47,364 [INFO] 3 corsi in programma: ne annuncio i primi 2
+2026-12-04 08:34:47,364 [WARNING] voce 1 ignorata: servono 'titolo' e 'data_inizio' (AAAA-MM-GG)
+2026-12-04 08:34:47,364 [WARNING] voce 2 ignorata: servono 'titolo' e 'data_inizio' (AAAA-MM-GG)
+2026-12-04 08:34:47,366 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:34:47,366 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:34:47,367 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:34:47,367 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:34:47,367 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:34:47,368 [WARNING] voce 1 (Corso POCUS): 'ogni_settimane' deve essere un numero da 1 a 8; uso 1 (ogni settimana)
+2026-12-04 08:34:47,371 [WARNING] immagine 'locandine/corso uno.png' ignorata (file 'locandine/corso uno.png' troppo grande (0 KB, massimo 0 KB)): l'avviso esce senza locandina
+2026-12-04 08:34:47,372 [WARNING] immagine 'locandine/non_esiste.png' ignorata (file 'locandine/non_esiste.png' non trovato nel repo): l'avviso esce senza locandina
+2026-12-04 08:34:47,372 [WARNING] immagine '../segreto.png' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:34:47,373 [WARNING] immagine '/etc/passwd.png' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:34:47,374 [WARNING] immagine 'locandine/corso uno.exe' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:34:47,374 [WARNING] immagine 'javascript:alert(1)' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:34:47,375 [WARNING] immagine 'ftp://a/b.png' ignorata (file 'ftp://a/b.png' non trovato nel repo): l'avviso esce senza locandina
+2026-12-04 08:34:47,380 [ERROR]     post corso fallito: boom
+2026-12-04 08:34:47,380 [INFO] Facebook corsi: 0/1 post programmati
+2026-12-04 08:34:47,380 [INFO]     corso 'Corso base di ecografia' programmato per Fri 04/12 12:30 -> 1_2
+2026-12-04 08:34:47,381 [INFO] Facebook corsi: 1/1 post programmati
+2026-12-04 08:34:47,381 [WARNING]     locandina non caricata (upload fallito): post solo testo
+2026-12-04 08:34:47,381 [INFO]     corso 'Corso base di ecografia' programmato per Fri 04/12 12:30 -> 1_2
+2026-12-04 08:34:47,381 [INFO] Facebook corsi: 1/1 post programmati
+2026-12-04 08:34:47,382 [INFO]     corso 'Corso base di ecografia' programmato per Fri 04/12 12:30 -> 1_2
+2026-12-04 08:34:47,382 [INFO] Facebook corsi: 1/1 post programmati
+2026-12-04 08:34:47,384 [INFO] Telegram: inviati 4/4 messaggi al canale
+2026-12-04 08:34:47,387 [INFO] Telegram: inviati 3/3 messaggi al canale
+2026-12-04 08:34:47,391 [INFO] Email (prova a vuoto): anteprima in anteprima_digest.html, podcast podcast-s49-2026.mp4
+2026-12-04 08:34:47,393 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:34:47,393 [INFO] === Email: OK ===
+2026-12-04 08:34:47,395 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:34:47,395 [WARNING] Invio con il podcast fallito: riprovo senza allegato
+2026-12-04 08:34:47,396 [INFO] === Email: FALLITO ===
+2026-12-04 08:34:47,397 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:34:47,398 [INFO] === Email: OK ===
+2026-12-04 08:34:47,412 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:34:47,413 [ERROR] Email: non rimandata (boom)
+2026-12-04 08:34:47,413 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:34:47,417 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:34:47,417 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:34:47,421 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:34:47,421 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:34:47,425 [INFO] Instagram: pubblicato (3 diapositive) -> POST1
+2026-12-04 08:34:47,426 [ERROR] Instagram: pubblicazione fallita (HTTP 400: token scaduto)
+2026-12-04 08:34:47,427 [INFO] Instagram: pubblicato (10 diapositive) -> POST1
+2026-12-04 08:34:47,429 [ERROR] Instagram: pubblicazione fallita (Instagram ha rifiutato il contenuto (ERROR))
+2026-12-04 08:34:47,430 [INFO] Instagram: pubblicato (1 diapositive) -> POST1
+2026-12-04 08:34:48,045 [INFO] Instagram: niente da pubblicare
+2026-12-04 08:34:48,533 [INFO] Instagram (prova a vuoto): 1 diapositive e didascalia in /tmp/tmp4daeg5vm/ig/
+2026-12-04 08:34:48,537 [WARNING] Instagram: IG_USER_ID, FB_PAGE_ID o token (IG_PAGE_TOKEN / FB_PAGE_TOKEN) mancanti - non pubblico
+2026-12-04 08:34:48,542 [ERROR] Instagram: Reel non pubblicato (creazione del contenitore: HTTP 400: token scaduto)
+2026-12-04 08:34:48,543 [INFO] Instagram: Reel pubblicato -> REEL1
+2026-12-04 08:34:48,545 [WARNING] Instagram: stato del contenitore CONT: {'status_code': 'ERROR'}
+2026-12-04 08:34:48,545 [WARNING] Instagram: Reel, elaborazione non riuscita (Instagram ha rifiutato il contenuto (ERROR)) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:34:48,545 [WARNING] Instagram: stato del contenitore CONT: {'status_code': 'ERROR'}
+2026-12-04 08:34:48,545 [WARNING] Instagram: Reel, elaborazione non riuscita (Instagram ha rifiutato il contenuto (ERROR)) - tentativo 2, riprovo tra 90 s
+2026-12-04 08:34:48,545 [WARNING] Instagram: stato del contenitore CONT: {'status_code': 'ERROR'}
+2026-12-04 08:34:48,545 [ERROR] Instagram: Reel non pubblicato (elaborazione: Instagram ha rifiutato il contenuto (ERROR))
+2026-12-04 08:34:53,200 [INFO] Instagram: Reel delle schede pronto (0.1 MB)
+2026-12-04 08:34:53,200 [ERROR] Instagram: Reel delle schede non creato (boom)
+2026-12-04 08:34:53,708 [INFO] Instagram (prova a vuoto): 1 diapositive e didascalia in /tmp/tmpab6plgi8/ig/
+2026-12-04 08:34:56,794 [INFO] Instagram (prova a vuoto): Reel delle schede 0.1 MB in /tmp/tmpab6plgi8/ig/reel-schede.mp4
+2026-12-04 08:35:00,252 [INFO] Instagram: Reel delle schede pronto (0.1 MB)
+2026-12-04 08:35:04,121 [INFO] Instagram (prova a vuoto): Reel del podcast 6 s, 0.1 MB in /tmp/tmpm1dvfsc1/ig/reel-podcast.mp4
+2026-12-04 08:35:04,132 [INFO] Instagram: nessun video del podcast, niente Reel dell'estratto
+2026-12-04 08:35:04,132 [INFO] Instagram: nessun video del podcast, niente Reel dell'estratto
+2026-12-04 08:35:04,708 [ERROR] Instagram: pubblicazione fallita (HTTP 500)
+2026-12-04 08:35:04,709 [WARNING] Instagram: contenuto non ancora pronto - tentativo 1, riprovo tra 20 s
+2026-12-04 08:35:04,709 [WARNING] Instagram: contenuto non ancora pronto - tentativo 2, riprovo tra 20 s
+2026-12-04 08:35:04,709 [INFO] Instagram: pubblicato (2 diapositive) -> POST
+2026-12-04 08:35:04,710 [INFO] Instagram: riprovo il Reel prendendo il video da Facebook
+2026-12-04 08:35:04,710 [INFO] Instagram: Reel pubblicato -> POST
+2026-12-04 08:35:04,711 [WARNING] Instagram: contenuto non ancora pronto - tentativo 1, riprovo tra 20 s
+2026-12-04 08:35:04,711 [WARNING] Instagram: contenuto non ancora pronto - tentativo 2, riprovo tra 20 s
+2026-12-04 08:35:04,711 [WARNING] Instagram: contenuto non ancora pronto - tentativo 3, riprovo tra 20 s
+2026-12-04 08:35:04,711 [ERROR] Instagram: pubblicazione fallita (HTTP 400: {"error":{"message":"Media ID is not available","code":9007,"error_subcode":2207027}})
+2026-12-04 08:35:04,711 [ERROR] Instagram: Reel non pubblicato (caricamento del video: HTTP 400: token scaduto)
+2026-12-04 08:35:04,712 [WARNING] Instagram: stato del contenitore C1: {'status_code': 'FINISHED'}
+2026-12-04 08:35:04,712 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:35:04,712 [WARNING] Instagram: stato del contenitore C2: {'status_code': 'FINISHED'}
+2026-12-04 08:35:04,712 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 2, riprovo tra 90 s
+2026-12-04 08:35:04,712 [INFO] Instagram: Reel pubblicato -> REEL
+2026-12-04 08:35:04,713 [WARNING] Instagram: stato del contenitore C1: {'status_code': 'FINISHED'}
+2026-12-04 08:35:04,713 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: {"type":"ProcessingFailedError","message":"Request processing failed"}) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:35:04,713 [INFO] Instagram: Reel pubblicato -> REEL
+2026-12-04 08:35:04,714 [ERROR] Instagram: Reel non pubblicato (pubblicazione: HTTP 500)
+2026-12-04 08:35:04,714 [WARNING] Instagram: stato del contenitore C1: {'status_code': 'FINISHED'}
+2026-12-04 08:35:04,714 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:35:04,714 [WARNING] Instagram: stato del contenitore C2: {'status_code': 'FINISHED'}
+2026-12-04 08:35:04,715 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 2, riprovo tra 90 s
+2026-12-04 08:35:04,715 [WARNING] Instagram: stato del contenitore C3: {'status_code': 'FINISHED'}
+2026-12-04 08:35:04,715 [ERROR] Instagram: Reel non pubblicato (caricamento del video: HTTP 400: ProcessingFailedError)
+2026-12-04 08:36:08,888 [INFO] LinkedIn (prova a vuoto): podcast completo; titolo e testo in /tmp/tmp__g1kmsg/
+2026-12-04 08:36:08,893 [INFO] LinkedIn: LINKEDIN_TOKEN / LINKEDIN_AUTORE mancanti - non pubblico
+2026-12-04 08:36:08,898 [INFO] LinkedIn: video pubblicato -> urn:li:share:9 (0.0 MB)
+2026-12-04 08:36:09,425 [INFO] PubMed ESearch: 2 hit in 7 giorni, PMID recuperati 2
+2026-12-04 08:36:09,426 [INFO] Claude filtra 4 candidati -> 8 in graduatoria, 5 pubblicati
+2026-12-04 08:36:09,426 [ERROR] Filtro Claude fallito (Anthropic API unavailable); si procede con il fallback per data
+2026-12-04 08:36:09,426 [ERROR] Nessun articolo validato come POCUS: invio da annullare
+2026-12-04 08:36:09,426 [INFO] Claude filtra 4 candidati -> 8 in graduatoria, 5 pubblicati
+2026-12-04 08:36:09,427 [INFO]     [10000000] ecografia polmonare -- POCUS
+2026-12-04 08:36:09,427 [INFO] Composizione: 0 da riviste ecografia/urgenza su 1
+2026-12-04 08:36:09,427 [INFO] Selezione finale: 1 articoli
+2026-12-04 08:36:09,427 [INFO] Claude filtra 4 candidati -> 8 in graduatoria, 5 pubblicati
+2026-12-04 08:36:09,427 [INFO]     [10000001] ecografia vascolare -- POCUS
+2026-12-04 08:36:09,427 [INFO] Composizione: 0 da riviste ecografia/urgenza su 1
+2026-12-04 08:36:09,427 [INFO] Selezione finale: 1 articoli
+2026-12-04 08:36:09,435 [WARNING] Podcast: il video e' ancora in elaborazione su Facebook (stato 'processing'): non verificato
+2026-12-04 08:36:09,440 [WARNING] Podcast: durata del video su Facebook non leggibile (rete)
+2026-12-04 08:36:09,443 [INFO] Podcast: video su Facebook controllato (144 s su 144 s)
+2026-12-04 08:36:09,444 [WARNING] Podcast: durata del video su Facebook non leggibile (rete)
+2026-12-04 08:36:09,449 [WARNING] Podcast mp4 non allegabile: 2.0 MB (+ 0.0 MB di schede), massimo 1 MB per il podcast e 17 in tutto
+2026-12-04 08:36:09,449 [WARNING] Podcast mp4 non allegabile: 2.0 MB (+ 1.0 MB di schede), massimo 15 MB per il podcast e 2.2 in tutto
+2026-12-04 08:36:09,449 [WARNING] Podcast mp4 non allegabile: 2.0 MB (+ 0.0 MB di schede), massimo 1 MB per il podcast e 1 in tutto
+2026-12-04 08:36:09,449 [WARNING] Podcast mp3 non allegabile: 0.5 MB (+ 1.0 MB di schede), massimo 1 MB per il podcast e 1 in tutto
+2026-12-04 08:36:09,452 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:36:09,452 [INFO] === Destinatari: 1 ===
+2026-12-04 08:36:09,452 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:36:09,452 [INFO] Generazione schede PNG...
+2026-12-04 08:36:09,457 [INFO] === Email: OK ===
+2026-12-04 08:36:09,457 [INFO] === Telegram: OK ===
+2026-12-04 08:36:09,459 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:36:09,459 [INFO] === Destinatari: 1 ===
+2026-12-04 08:36:09,459 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:36:09,459 [INFO] Generazione schede PNG...
+2026-12-04 08:36:09,460 [INFO] === Email: OK ===
+2026-12-04 08:36:09,460 [INFO] === Telegram: OK ===
+2026-12-04 08:36:09,462 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:36:09,462 [INFO] === Destinatari: 1 ===
+2026-12-04 08:36:09,462 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:36:09,462 [INFO] Generazione schede PNG...
+2026-12-04 08:36:09,462 [WARNING] Invio con il podcast fallito: riprovo senza allegato
+2026-12-04 08:36:09,463 [INFO] === Email: OK ===
+2026-12-04 08:36:09,463 [INFO] === Telegram: OK ===
+2026-12-04 08:36:09,466 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:36:09,466 [WARNING] === MODALITA' SOLO PODCAST: la mail col podcast va solo a AVVISI_EMAIL, niente iscritti, Telegram o social ===
+2026-12-04 08:36:09,466 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:36:09,466 [INFO] Generazione schede PNG...
+2026-12-04 08:36:09,466 [ERROR] Solo podcast: podcast non generato (vedi le righe 'Podcast' e 'Gemini')
+2026-12-04 08:36:09,468 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:36:09,468 [WARNING] === MODALITA' SOLO PODCAST: la mail col podcast va solo a AVVISI_EMAIL, niente iscritti, Telegram o social ===
+2026-12-04 08:36:09,468 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:36:09,468 [INFO] Generazione schede PNG...
+2026-12-04 08:36:09,469 [INFO] === Solo podcast: mail di prova inviata ===
+2026-12-04 08:36:09,471 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:36:09,471 [WARNING] === MODALITA' SOLO PODCAST: la mail col podcast va solo a GMAIL_USER, niente iscritti, Telegram o social ===
+2026-12-04 08:36:09,471 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:36:09,471 [INFO] Generazione schede PNG...
+2026-12-04 08:36:09,471 [INFO] === Solo podcast: mail di prova inviata ===
+2026-12-04 08:36:09,472 [WARNING] Podcast non generato (boom): la newsletter parte senza
+2026-12-04 08:36:09,472 [INFO] Generazione del podcast (al massimo 25 minuti)...
+2026-12-04 08:36:09,473 [INFO] Podcast pronto in 0 minuti: /tmp/tmpvviz856_/p.mp4
+2026-12-04 08:36:09,474 [WARNING] Podcast non generato: manca il secret GEMINI_API_KEY
+2026-12-04 08:36:09,474 [WARNING] Podcast non allegato (/non/esiste.mp4): [Errno 2] No such file or directory: '/non/esiste.mp4'
+2026-12-04 08:36:09,475 [INFO] Email inviata via SMTP a 1 destinatari (Bcc), 0 immagini allegate
+2026-12-04 08:36:09,478 [INFO] Email inviata via SMTP a 1 destinatari (Bcc), 1 immagini allegate, podcast podcast-s47-2026.mp4 allegato
+2026-12-04 08:36:09,481 [INFO] Email inviata via SMTP a 1 destinatari (Bcc), 0 immagini allegate
+2026-12-04 08:36:09,486 [INFO] Facebook (prova a vuoto): Reel schede, stesso video di Instagram; descrizione in /tmp/tmpe8snuxzj/
+2026-12-04 08:36:09,487 [WARNING] Facebook: FB_PAGE_ID o FB_PAGE_TOKEN mancanti - Reel non pubblicato
+2026-12-04 08:36:09,489 [WARNING] Facebook: Reel ancora in elaborazione dopo 0 s (stato ''): controllare sulla Pagina
+2026-12-04 08:36:09,491 [INFO] Facebook: Reel pubblicato -> V1
+2026-12-04 08:36:09,491 [ERROR] Facebook: Reel non pubblicato (HTTP 400)
+2026-12-04 08:36:09,493 [WARNING] Facebook: Reel ancora in elaborazione dopo 300 s (stato ''): controllare sulla Pagina
+2026-12-04 08:36:09,493 [INFO] Facebook: Reel pubblicato -> V
+2026-12-04 08:36:09,496 [INFO] Facebook: Reel pubblicato -> V1
+2026-12-04 08:36:09,498 [ERROR] Facebook: Reel non pubblicato (Facebook ha rifiutato il video (stato error) )
+2026-12-04 08:36:09,499 [WARNING] Facebook: Reel di 91 s fuori dai limiti (3-90 s) - non pubblicato
+2026-12-04 08:36:09,499 [WARNING] Facebook: Reel di 2 s fuori dai limiti (3-90 s) - non pubblicato
+2026-12-04 08:36:09,502 [INFO] Instagram: riprovo il Reel facendo scaricare il video da un indirizzo pubblico (GitHub)
+2026-12-04 08:36:09,505 [INFO] Instagram: riprovo il Reel facendo scaricare il video da un indirizzo pubblico (GitHub)
+2026-12-04 08:36:09,507 [ERROR] Instagram: Reel non pubblicato (video su GitHub: HTTP 403: Resource not accessible)
+2026-12-04 08:36:09,518 [INFO]   corsa 3: prova o altra settimana, la salto
+2026-12-04 08:36:09,520 [INFO] Corsa da ripubblicare: 2 (settimana 47/2026, 1 articoli)
+2026-12-04 08:36:09,523 [INFO] === Ripubblicazione: ig_schede ===
+2026-12-04 08:36:09,523 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:36:09,537 [INFO]   corsa 3: la mail e' gia' partita, la salto
+2026-12-04 08:36:09,538 [INFO] Corsa da ripubblicare: 2 (settimana 47/2026, 1 articoli)
+2026-12-04 08:36:09,542 [INFO] Corsa da ripubblicare: 2 (settimana 47/2026, 1 articoli)
+2026-12-04 08:36:09,546 [INFO]   corsa 3: la mail e' gia' partita, la salto
+2026-12-04 08:36:09,549 [INFO] Instagram: Reel del podcast pronto (80 s, 0.0 MB)
+2026-12-04 08:36:09,551 [INFO] Instagram: Reel delle schede pronto (0.0 MB)
+2026-12-04 08:36:12,086 [INFO] Instagram: prima immagine con la pagina di iscrizione (252 KB)
+2026-12-04 08:36:12,986 [INFO] Instagram (prova a vuoto): 4 diapositive e didascalia in /tmp/tmp92bqyu28/instagram/
+2026-12-04 08:36:16,050 [INFO] Instagram: prima immagine con la pagina di iscrizione (252 KB)
+2026-12-04 08:36:16,850 [INFO] Instagram (prova a vuoto): 4 diapositive e didascalia in /tmp/tmp92bqyu28/instagram/
+2026-12-04 08:36:17,498 [INFO] Instagram: non configurato (IG_USER_ID / FB_PAGE_ID / IG_PAGE_TOKEN) - salto
+2026-12-04 08:36:17,499 [INFO] Telegram: podcast inviato (mp4, 0.0 MB)
+2026-12-04 08:36:17,500 [INFO] Telegram: podcast inviato (mp4, 0.0 MB)
+2026-12-04 08:36:17,501 [WARNING] Telegram: TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID mancanti - podcast non inviato
+2026-12-04 08:36:17,502 [WARNING] Telegram: podcast mp4 non inviato (HTTP 413 Request Entity Too Large)
+2026-12-04 08:36:17,502 [INFO] Telegram: podcast inviato (mp3, 0.0 MB)
+2026-12-04 08:36:17,514 [INFO] X: post pubblicato -> T1
+2026-12-04 08:36:17,516 [ERROR] X: post non pubblicato (HTTP 402: CreditsDepleted)
+2026-12-04 08:36:17,525 [INFO] X: post pubblicato -> T1
+2026-12-04 08:36:17,532 [ERROR] X: post non pubblicato (X ha rifiutato il video: {'code': 1})
+2026-12-04 08:36:17,535 [INFO] X (prova a vuoto): post con il Reel, testo in /tmp/tmp5ze8o6yf/testo-x.txt
+2026-12-04 08:36:17,536 [INFO] X: chiavi mancanti (X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET) - non pubblico
+2026-12-04 08:36:17,537 [ERROR] X: post non pubblicato (boom)
+2026-12-04 08:36:17,538 [INFO] YouTube (prova a vuoto): schede, stesso video di Instagram; titolo e descrizione in /tmp/tmpad3ctoi0/
+2026-12-04 08:36:17,542 [INFO] YouTube: video pubblicato -> https://youtu.be/VID1 (0.0 MB)
+2026-12-04 08:36:17,548 [INFO] YouTube: YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN mancanti - non pubblico
+2026-12-04 08:37:17,214 [WARNING] Archivio non scritto: [Errno 2] No such file or directory: '/proc/vietato'
+2026-12-04 08:37:17,215 [INFO] Archivio scritto in /tmp/tmppasl2sve/digest-s07-2026.json
+2026-12-04 08:37:17,219 [INFO] Avviso inviato
+2026-12-04 08:37:17,220 [INFO] Avviso inviato
+2026-12-04 08:37:17,221 [WARNING] Avviso non inviato: rete
+2026-12-04 08:37:17,222 [INFO] Avviso inviato
+2026-12-04 08:37:17,222 [WARNING] Avviso non inviato: mancano GMAIL_USER / AVVISI_EMAIL
+2026-12-04 08:37:17,223 [INFO] Nessun problema: nessun avviso
+2026-12-04 08:37:17,224 [INFO] Prova (dry_run / solo_*): nessun avviso
+2026-12-04 08:37:17,224 [INFO] Prova (dry_run / solo_*): nessun avviso
+2026-12-04 08:37:17,225 [INFO] Prova (dry_run / solo_*): nessun avviso
+2026-12-04 08:37:17,228 [WARNING] Instagram: prima immagine non generata (disco)
+2026-12-04 08:37:17,229 [WARNING] Instagram: pagina di iscrizione '/tmp/tmp3xbol194/non-esiste.html' non trovata - niente prima immagine
+2026-12-04 08:37:18,595 [INFO] Instagram: prima immagine con la pagina di iscrizione (96 KB)
+2026-12-04 08:37:18,603 [WARNING] corsi.json non leggibile, nessun avviso corsi: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)
+2026-12-04 08:37:18,606 [INFO] 3 corsi in programma: ne annuncio i primi 2
+2026-12-04 08:37:18,606 [WARNING] voce 1 ignorata: servono 'titolo' e 'data_inizio' (AAAA-MM-GG)
+2026-12-04 08:37:18,606 [WARNING] voce 2 ignorata: servono 'titolo' e 'data_inizio' (AAAA-MM-GG)
+2026-12-04 08:37:18,608 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:37:18,608 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:37:18,609 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:37:18,609 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:37:18,610 [INFO] Corso 'Corso POCUS': non in questa settimana (ogni 2 settimane)
+2026-12-04 08:37:18,610 [WARNING] voce 1 (Corso POCUS): 'ogni_settimane' deve essere un numero da 1 a 8; uso 1 (ogni settimana)
+2026-12-04 08:37:18,614 [WARNING] immagine 'locandine/corso uno.png' ignorata (file 'locandine/corso uno.png' troppo grande (0 KB, massimo 0 KB)): l'avviso esce senza locandina
+2026-12-04 08:37:18,614 [WARNING] immagine 'locandine/non_esiste.png' ignorata (file 'locandine/non_esiste.png' non trovato nel repo): l'avviso esce senza locandina
+2026-12-04 08:37:18,614 [WARNING] immagine '../segreto.png' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:37:18,615 [WARNING] immagine '/etc/passwd.png' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:37:18,615 [WARNING] immagine 'locandine/corso uno.exe' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:37:18,616 [WARNING] immagine 'javascript:alert(1)' ignorata (deve essere un percorso nel repo (es. locandine/corso.jpg; formati jpg, png, gif) o un URL https): l'avviso esce senza locandina
+2026-12-04 08:37:18,617 [WARNING] immagine 'ftp://a/b.png' ignorata (file 'ftp://a/b.png' non trovato nel repo): l'avviso esce senza locandina
+2026-12-04 08:37:18,621 [ERROR]     post corso fallito: boom
+2026-12-04 08:37:18,621 [INFO] Facebook corsi: 0/1 post programmati
+2026-12-04 08:37:18,622 [INFO]     corso 'Corso base di ecografia' programmato per Fri 04/12 12:30 -> 1_2
+2026-12-04 08:37:18,622 [INFO] Facebook corsi: 1/1 post programmati
+2026-12-04 08:37:18,622 [WARNING]     locandina non caricata (upload fallito): post solo testo
+2026-12-04 08:37:18,622 [INFO]     corso 'Corso base di ecografia' programmato per Fri 04/12 12:30 -> 1_2
+2026-12-04 08:37:18,623 [INFO] Facebook corsi: 1/1 post programmati
+2026-12-04 08:37:18,623 [INFO]     corso 'Corso base di ecografia' programmato per Fri 04/12 12:30 -> 1_2
+2026-12-04 08:37:18,623 [INFO] Facebook corsi: 1/1 post programmati
+2026-12-04 08:37:18,625 [INFO] Telegram: inviati 4/4 messaggi al canale
+2026-12-04 08:37:18,628 [INFO] Telegram: inviati 3/3 messaggi al canale
+2026-12-04 08:37:18,632 [INFO] Email (prova a vuoto): anteprima in anteprima_digest.html, podcast podcast-s49-2026.mp4
+2026-12-04 08:37:18,634 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:37:18,634 [INFO] === Email: OK ===
+2026-12-04 08:37:18,636 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:37:18,636 [WARNING] Invio con il podcast fallito: riprovo senza allegato
+2026-12-04 08:37:18,636 [INFO] === Email: FALLITO ===
+2026-12-04 08:37:18,638 [INFO] Email: rimando la newsletter della settimana 49/2026 a 2 destinatari
+2026-12-04 08:37:18,638 [INFO] === Email: OK ===
+2026-12-04 08:37:18,648 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:37:18,649 [ERROR] Email: non rimandata (boom)
+2026-12-04 08:37:18,649 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:37:18,653 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:37:18,653 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:37:18,662 [INFO] === Ripubblicazione: email ===
+2026-12-04 08:37:18,663 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:37:18,666 [INFO] Instagram: pubblicato (3 diapositive) -> POST1
+2026-12-04 08:37:18,667 [ERROR] Instagram: pubblicazione fallita (HTTP 400: token scaduto)
+2026-12-04 08:37:18,669 [INFO] Instagram: pubblicato (10 diapositive) -> POST1
+2026-12-04 08:37:18,670 [ERROR] Instagram: pubblicazione fallita (Instagram ha rifiutato il contenuto (ERROR))
+2026-12-04 08:37:18,671 [INFO] Instagram: pubblicato (1 diapositive) -> POST1
+2026-12-04 08:37:19,294 [INFO] Instagram: niente da pubblicare
+2026-12-04 08:37:19,787 [INFO] Instagram (prova a vuoto): 1 diapositive e didascalia in /tmp/tmpqvf329r6/ig/
+2026-12-04 08:37:19,791 [WARNING] Instagram: IG_USER_ID, FB_PAGE_ID o token (IG_PAGE_TOKEN / FB_PAGE_TOKEN) mancanti - non pubblico
+2026-12-04 08:37:19,795 [ERROR] Instagram: Reel non pubblicato (creazione del contenitore: HTTP 400: token scaduto)
+2026-12-04 08:37:19,796 [INFO] Instagram: Reel pubblicato -> REEL1
+2026-12-04 08:37:19,797 [WARNING] Instagram: stato del contenitore CONT: {'status_code': 'ERROR'}
+2026-12-04 08:37:19,797 [WARNING] Instagram: Reel, elaborazione non riuscita (Instagram ha rifiutato il contenuto (ERROR)) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:37:19,797 [WARNING] Instagram: stato del contenitore CONT: {'status_code': 'ERROR'}
+2026-12-04 08:37:19,797 [WARNING] Instagram: Reel, elaborazione non riuscita (Instagram ha rifiutato il contenuto (ERROR)) - tentativo 2, riprovo tra 90 s
+2026-12-04 08:37:19,797 [WARNING] Instagram: stato del contenitore CONT: {'status_code': 'ERROR'}
+2026-12-04 08:37:19,797 [ERROR] Instagram: Reel non pubblicato (elaborazione: Instagram ha rifiutato il contenuto (ERROR))
+2026-12-04 08:37:24,170 [INFO] Instagram: Reel delle schede pronto (0.1 MB)
+2026-12-04 08:37:24,170 [ERROR] Instagram: Reel delle schede non creato (boom)
+2026-12-04 08:37:24,686 [INFO] Instagram (prova a vuoto): 1 diapositive e didascalia in /tmp/tmp4zt7bu78/ig/
+2026-12-04 08:37:27,741 [INFO] Instagram (prova a vuoto): Reel delle schede 0.1 MB in /tmp/tmp4zt7bu78/ig/reel-schede.mp4
+2026-12-04 08:37:31,298 [INFO] Instagram: Reel delle schede pronto (0.1 MB)
+2026-12-04 08:37:34,760 [INFO] Instagram (prova a vuoto): Reel del podcast 6 s, 0.1 MB in /tmp/tmpzjiwo149/ig/reel-podcast.mp4
+2026-12-04 08:37:34,770 [INFO] Instagram: nessun video del podcast, niente Reel dell'estratto
+2026-12-04 08:37:34,770 [INFO] Instagram: nessun video del podcast, niente Reel dell'estratto
+2026-12-04 08:37:35,296 [ERROR] Instagram: pubblicazione fallita (HTTP 500)
+2026-12-04 08:37:35,296 [WARNING] Instagram: contenuto non ancora pronto - tentativo 1, riprovo tra 20 s
+2026-12-04 08:37:35,296 [WARNING] Instagram: contenuto non ancora pronto - tentativo 2, riprovo tra 20 s
+2026-12-04 08:37:35,296 [INFO] Instagram: pubblicato (2 diapositive) -> POST
+2026-12-04 08:37:35,297 [INFO] Instagram: riprovo il Reel prendendo il video da Facebook
+2026-12-04 08:37:35,297 [INFO] Instagram: Reel pubblicato -> POST
+2026-12-04 08:37:35,297 [WARNING] Instagram: contenuto non ancora pronto - tentativo 1, riprovo tra 20 s
+2026-12-04 08:37:35,297 [WARNING] Instagram: contenuto non ancora pronto - tentativo 2, riprovo tra 20 s
+2026-12-04 08:37:35,297 [WARNING] Instagram: contenuto non ancora pronto - tentativo 3, riprovo tra 20 s
+2026-12-04 08:37:35,298 [ERROR] Instagram: pubblicazione fallita (HTTP 400: {"error":{"message":"Media ID is not available","code":9007,"error_subcode":2207027}})
+2026-12-04 08:37:35,298 [ERROR] Instagram: Reel non pubblicato (caricamento del video: HTTP 400: token scaduto)
+2026-12-04 08:37:35,298 [WARNING] Instagram: stato del contenitore C1: {'status_code': 'FINISHED'}
+2026-12-04 08:37:35,298 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:37:35,298 [WARNING] Instagram: stato del contenitore C2: {'status_code': 'FINISHED'}
+2026-12-04 08:37:35,298 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 2, riprovo tra 90 s
+2026-12-04 08:37:35,299 [INFO] Instagram: Reel pubblicato -> REEL
+2026-12-04 08:37:35,299 [WARNING] Instagram: stato del contenitore C1: {'status_code': 'FINISHED'}
+2026-12-04 08:37:35,299 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: {"type":"ProcessingFailedError","message":"Request processing failed"}) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:37:35,299 [INFO] Instagram: Reel pubblicato -> REEL
+2026-12-04 08:37:35,300 [ERROR] Instagram: Reel non pubblicato (pubblicazione: HTTP 500)
+2026-12-04 08:37:35,300 [WARNING] Instagram: stato del contenitore C1: {'status_code': 'FINISHED'}
+2026-12-04 08:37:35,300 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 1, riprovo tra 30 s
+2026-12-04 08:37:35,300 [WARNING] Instagram: stato del contenitore C2: {'status_code': 'FINISHED'}
+2026-12-04 08:37:35,300 [WARNING] Instagram: Reel, caricamento del video non riuscita (HTTP 400: ProcessingFailedError) - tentativo 2, riprovo tra 90 s
+2026-12-04 08:37:35,300 [WARNING] Instagram: stato del contenitore C3: {'status_code': 'FINISHED'}
+2026-12-04 08:37:35,300 [ERROR] Instagram: Reel non pubblicato (caricamento del video: HTTP 400: ProcessingFailedError)
+2026-12-04 08:38:34,181 [INFO] LinkedIn (prova a vuoto): podcast completo; titolo e testo in /tmp/tmp92fxo1fj/
+2026-12-04 08:38:34,184 [INFO] LinkedIn: LINKEDIN_TOKEN / LINKEDIN_AUTORE mancanti - non pubblico
+2026-12-04 08:38:34,187 [INFO] LinkedIn: video pubblicato -> urn:li:share:9 (0.0 MB)
+2026-12-04 08:38:34,774 [INFO] PubMed ESearch: 2 hit in 7 giorni, PMID recuperati 2
+2026-12-04 08:38:34,775 [INFO] Claude filtra 4 candidati -> 8 in graduatoria, 5 pubblicati
+2026-12-04 08:38:34,775 [ERROR] Filtro Claude fallito (Anthropic API unavailable); si procede con il fallback per data
+2026-12-04 08:38:34,775 [ERROR] Nessun articolo validato come POCUS: invio da annullare
+2026-12-04 08:38:34,776 [INFO] Claude filtra 4 candidati -> 8 in graduatoria, 5 pubblicati
+2026-12-04 08:38:34,776 [INFO]     [10000000] ecografia polmonare -- POCUS
+2026-12-04 08:38:34,776 [INFO] Composizione: 0 da riviste ecografia/urgenza su 1
+2026-12-04 08:38:34,776 [INFO] Selezione finale: 1 articoli
+2026-12-04 08:38:34,776 [INFO] Claude filtra 4 candidati -> 8 in graduatoria, 5 pubblicati
+2026-12-04 08:38:34,776 [INFO]     [10000001] ecografia vascolare -- POCUS
+2026-12-04 08:38:34,776 [INFO] Composizione: 0 da riviste ecografia/urgenza su 1
+2026-12-04 08:38:34,777 [INFO] Selezione finale: 1 articoli
+2026-12-04 08:38:34,782 [WARNING] Podcast: il video e' ancora in elaborazione su Facebook (stato 'processing'): non verificato
+2026-12-04 08:38:34,789 [WARNING] Podcast: durata del video su Facebook non leggibile (rete)
+2026-12-04 08:38:34,795 [INFO] Podcast: video su Facebook controllato (144 s su 144 s)
+2026-12-04 08:38:34,795 [WARNING] Podcast: durata del video su Facebook non leggibile (rete)
+2026-12-04 08:38:34,803 [WARNING] Podcast mp4 non allegabile: 2.0 MB (+ 0.0 MB di schede), massimo 1 MB per il podcast e 17 in tutto
+2026-12-04 08:38:34,803 [WARNING] Podcast mp4 non allegabile: 2.0 MB (+ 1.0 MB di schede), massimo 15 MB per il podcast e 2.2 in tutto
+2026-12-04 08:38:34,803 [WARNING] Podcast mp4 non allegabile: 2.0 MB (+ 0.0 MB di schede), massimo 1 MB per il podcast e 1 in tutto
+2026-12-04 08:38:34,804 [WARNING] Podcast mp3 non allegabile: 0.5 MB (+ 1.0 MB di schede), massimo 1 MB per il podcast e 1 in tutto
+2026-12-04 08:38:34,807 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:38:34,807 [INFO] === Destinatari: 1 ===
+2026-12-04 08:38:34,807 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:38:34,807 [INFO] Generazione schede PNG...
+2026-12-04 08:38:34,811 [INFO] === Email: OK ===
+2026-12-04 08:38:34,811 [INFO] === Telegram: OK ===
+2026-12-04 08:38:34,814 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:38:34,814 [INFO] === Destinatari: 1 ===
+2026-12-04 08:38:34,814 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:38:34,814 [INFO] Generazione schede PNG...
+2026-12-04 08:38:34,815 [INFO] === Email: OK ===
+2026-12-04 08:38:34,815 [INFO] === Telegram: OK ===
+2026-12-04 08:38:34,818 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:38:34,818 [INFO] === Destinatari: 1 ===
+2026-12-04 08:38:34,818 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:38:34,818 [INFO] Generazione schede PNG...
+2026-12-04 08:38:34,818 [WARNING] Invio con il podcast fallito: riprovo senza allegato
+2026-12-04 08:38:34,819 [INFO] === Email: OK ===
+2026-12-04 08:38:34,819 [INFO] === Telegram: OK ===
+2026-12-04 08:38:34,821 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:38:34,822 [WARNING] === MODALITA' SOLO PODCAST: la mail col podcast va solo a AVVISI_EMAIL, niente iscritti, Telegram o social ===
+2026-12-04 08:38:34,822 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:38:34,822 [INFO] Generazione schede PNG...
+2026-12-04 08:38:34,822 [ERROR] Solo podcast: podcast non generato (vedi le righe 'Podcast' e 'Gemini')
+2026-12-04 08:38:34,830 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:38:34,830 [WARNING] === MODALITA' SOLO PODCAST: la mail col podcast va solo a AVVISI_EMAIL, niente iscritti, Telegram o social ===
+2026-12-04 08:38:34,830 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:38:34,831 [INFO] Generazione schede PNG...
+2026-12-04 08:38:34,831 [INFO] === Solo podcast: mail di prova inviata ===
+2026-12-04 08:38:34,833 [INFO] === POCUS Weekly Digest — settimana 47/2026 ===
+2026-12-04 08:38:34,834 [WARNING] === MODALITA' SOLO PODCAST: la mail col podcast va solo a GMAIL_USER, niente iscritti, Telegram o social ===
+2026-12-04 08:38:34,834 [INFO] Selezionati 1 articoli finali
+2026-12-04 08:38:34,834 [INFO] Generazione schede PNG...
+2026-12-04 08:38:34,834 [INFO] === Solo podcast: mail di prova inviata ===
+2026-12-04 08:38:34,835 [WARNING] Podcast non generato (boom): la newsletter parte senza
+2026-12-04 08:38:34,836 [INFO] Generazione del podcast (al massimo 25 minuti)...
+2026-12-04 08:38:34,836 [INFO] Podcast pronto in 0 minuti: /tmp/tmp9znwxqar/p.mp4
+2026-12-04 08:38:34,837 [WARNING] Podcast non generato: manca il secret GEMINI_API_KEY
+2026-12-04 08:38:34,837 [WARNING] Podcast non allegato (/non/esiste.mp4): [Errno 2] No such file or directory: '/non/esiste.mp4'
+2026-12-04 08:38:34,838 [INFO] Email inviata via SMTP a 1 destinatari (Bcc), 0 immagini allegate
+2026-12-04 08:38:34,842 [INFO] Email inviata via SMTP a 1 destinatari (Bcc), 1 immagini allegate, podcast podcast-s47-2026.mp4 allegato
+2026-12-04 08:38:34,846 [INFO] Email inviata via SMTP a 1 destinatari (Bcc), 0 immagini allegate
+2026-12-04 08:38:34,851 [INFO] Facebook (prova a vuoto): Reel schede, stesso video di Instagram; descrizione in /tmp/tmpq34y4m1x/
+2026-12-04 08:38:34,852 [WARNING] Facebook: FB_PAGE_ID o FB_PAGE_TOKEN mancanti - Reel non pubblicato
+2026-12-04 08:38:34,854 [WARNING] Facebook: Reel ancora in elaborazione dopo 0 s (stato ''): controllare sulla Pagina
+2026-12-04 08:38:34,856 [INFO] Facebook: Reel pubblicato -> V1
+2026-12-04 08:38:34,857 [ERROR] Facebook: Reel non pubblicato (HTTP 400)
+2026-12-04 08:38:34,858 [WARNING] Facebook: Reel ancora in elaborazione dopo 300 s (stato ''): controllare sulla Pagina
+2026-12-04 08:38:34,858 [INFO] Facebook: Reel pubblicato -> V
+2026-12-04 08:38:34,862 [INFO] Facebook: Reel pubblicato -> V1
+2026-12-04 08:38:34,863 [ERROR] Facebook: Reel non pubblicato (Facebook ha rifiutato il video (stato error) )
+2026-12-04 08:38:34,865 [WARNING] Facebook: Reel di 91 s fuori dai limiti (3-90 s) - non pubblicato
+2026-12-04 08:38:34,865 [WARNING] Facebook: Reel di 2 s fuori dai limiti (3-90 s) - non pubblicato
+2026-12-04 08:38:34,869 [INFO] Instagram: riprovo il Reel facendo scaricare il video da un indirizzo pubblico (GitHub)
+2026-12-04 08:38:34,873 [INFO] Instagram: riprovo il Reel facendo scaricare il video da un indirizzo pubblico (GitHub)
+2026-12-04 08:38:34,876 [ERROR] Instagram: Reel non pubblicato (video su GitHub: HTTP 403: Resource not accessible)
+2026-12-04 08:38:34,888 [INFO]   corsa 3: prova o altra settimana, la salto
+2026-12-04 08:38:34,889 [INFO] Corsa da ripubblicare: 2 (settimana 47/2026, 1 articoli)
+2026-12-04 08:38:34,893 [INFO] === Ripubblicazione: ig_schede ===
+2026-12-04 08:38:34,894 [INFO] === Ripubblicazione finita ===
+2026-12-04 08:38:34,910 [INFO]   corsa 3: la mail e' gia' partita, la salto
+2026-12-04 08:38:34,911 [INFO] Corsa da ripubblicare: 2 (settimana 47/2026, 1 articoli)
+2026-12-04 08:38:34,916 [INFO] Corsa da ripubblicare: 2 (settimana 47/2026, 1 articoli)
+2026-12-04 08:38:34,921 [INFO]   corsa 3: la mail e' gia' partita, la salto
+2026-12-04 08:38:34,926 [INFO] Instagram: Reel del podcast pronto (80 s, 0.0 MB)
+2026-12-04 08:38:34,927 [INFO] Instagram: Reel delle schede pronto (0.0 MB)
+2026-12-04 08:38:37,621 [INFO] Instagram: prima immagine con la pagina di iscrizione (252 KB)
+2026-12-04 08:38:38,350 [INFO] Instagram (prova a vuoto): 4 diapositive e didascalia in /tmp/tmpvmd_li7m/instagram/
+2026-12-04 08:38:41,569 [INFO] Instagram: prima immagine con la pagina di iscrizione (252 KB)
+2026-12-04 08:38:42,459 [INFO] Instagram (prova a vuoto): 4 diapositive e didascalia in /tmp/tmpvmd_li7m/instagram/
+2026-12-04 08:38:43,073 [INFO] Instagram: non configurato (IG_USER_ID / FB_PAGE_ID / IG_PAGE_TOKEN) - salto
+2026-12-04 08:38:43,074 [INFO] Telegram: podcast inviato (mp4, 0.0 MB)
+2026-12-04 08:38:43,074 [INFO] Telegram: podcast inviato (mp4, 0.0 MB)
+2026-12-04 08:38:43,074 [WARNING] Telegram: TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID mancanti - podcast non inviato
+2026-12-04 08:38:43,075 [WARNING] Telegram: podcast mp4 non inviato (HTTP 413 Request Entity Too Large)
+2026-12-04 08:38:43,075 [INFO] Telegram: podcast inviato (mp3, 0.0 MB)
+2026-12-04 08:38:43,085 [INFO] X: post pubblicato -> T1
+2026-12-04 08:38:43,087 [ERROR] X: post non pubblicato (HTTP 402: CreditsDepleted)
+2026-12-04 08:38:43,095 [INFO] X: post pubblicato -> T1
+2026-12-04 08:38:43,101 [ERROR] X: post non pubblicato (X ha rifiutato il video: {'code': 1})
+2026-12-04 08:38:43,103 [INFO] X (prova a vuoto): post con il Reel, testo in /tmp/tmp4z_ua852/testo-x.txt
+2026-12-04 08:38:43,104 [INFO] X: chiavi mancanti (X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET) - non pubblico
+2026-12-04 08:38:43,105 [ERROR] X: post non pubblicato (boom)
+2026-12-04 08:38:43,105 [INFO] YouTube (prova a vuoto): schede, stesso video di Instagram; titolo e descrizione in /tmp/tmptt8n1620/
+2026-12-04 08:38:43,110 [INFO] YouTube: video pubblicato -> https://youtu.be/VID1 (0.0 MB)
+2026-12-04 08:38:43,117 [INFO] YouTube: YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN mancanti - non pubblico
