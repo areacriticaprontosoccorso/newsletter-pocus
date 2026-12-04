@@ -13,7 +13,9 @@ ANTHROPIC_API_KEY  = os.environ.get("ANTHROPIC_API_KEY", "")
 ANTHROPIC_MODEL    = "claude-sonnet-5"
 # Invio via SMTP con password per le app: nessuna dipendenza da Google Cloud.
 GMAIL_USER         = os.environ.get("GMAIL_USER_POCUS", "")
-GMAIL_APP_PASSWORD = os.environ.get("GMAIL_APP_PASSWORD", "")
+# La password app Google si copia con gli spazi ("abcd efgh ijkl mnop"): spazi, a capo e tab non fanno
+# parte della password, e un secret incollato male farebbe chiudere il login a Gmail.
+GMAIL_APP_PASSWORD = "".join(os.environ.get("GMAIL_APP_PASSWORD", "").split())
 # I destinatari sono l'unione di DESTINATARI_FISSI (nello script) e
 # subscribers.json, gestita da carica_destinatari().
 
