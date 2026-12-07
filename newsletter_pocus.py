@@ -35,6 +35,7 @@ from datetime import datetime, timedelta, timezone, time as dt_time
 import config as cfg
 import corsi as avvisi
 import instagram
+import iscritti
 import telegram_podcast
 from pocus_search import cerca_articoli_pubmed, potenzialmente_pocus
 
@@ -72,29 +73,35 @@ def esc(s):
 
 
 def carica_destinatari():
-    """Destinatari fissi + iscritti da subscribers.json.
+    """Destinatari fissi + iscritti: dal KV privato di Cloudflare se ISCRITTI_URL/ISCRITTI_TOKEN sono
+    impostati (vedi worker/README.md), altrimenti da subscribers.json come prima.
     NB: il log riporta solo i CONTEGGI, mai gli indirizzi — il log viene
     caricato come artifact e non deve contenere dati personali."""
     fissi = list(DESTINATARI_FISSI)
-    try:
-        sub_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "subscribers.json")
-        with open(sub_path, encoding="utf-8") as f:
-            subs = json.load(f)
-        emails_sub = [
-            s["email"].strip().lower()
-            for s in subs
-            if "@" in s.get("email", "") and " " not in s.get("email", "")
-        ]
-        tutti = list(fissi)
-        fissi_lower = {e.lower() for e in fissi}
-        for e in emails_sub:
-            if e not in fissi_lower:
-                tutti.append(e)
-        log.info(f"Destinatari: {len(tutti)} "
-                 f"({len(fissi)} fissi + {len(tutti) - len(fissi)} subscribers)")
-    except Exception as e:
-        log.error(f"Errore carica subscribers: {e} — uso solo i destinatari fissi ({len(fissi)})")
-        tutti = fissi
+    if iscritti.attivo():
+        # Iscritti nel KV privato di Cloudflare (ISCRITTI_URL e ISCRITTI_TOKEN impostati). Se lo scarico
+        # fallisce: ERROR nel log e solo i fissi, mai un vecchio elenco.
+        tutti = iscritti.destinatari_completi(fissi)
+    else:
+        try:
+            sub_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "subscribers.json")
+            with open(sub_path, encoding="utf-8") as f:
+                subs = json.load(f)
+            emails_sub = [
+                s["email"].strip().lower()
+                for s in subs
+                if "@" in s.get("email", "") and " " not in s.get("email", "")
+            ]
+            tutti = list(fissi)
+            fissi_lower = {e.lower() for e in fissi}
+            for e in emails_sub:
+                if e not in fissi_lower:
+                    tutti.append(e)
+            log.info(f"Destinatari: {len(tutti)} "
+                     f"({len(fissi)} fissi + {len(tutti) - len(fissi)} subscribers)")
+        except Exception as e:
+            log.error(f"Errore carica subscribers: {e} — uso solo i destinatari fissi ({len(fissi)})")
+            tutti = fissi
 
     # Deduplica ignorando le maiuscole, mantenendo l'ordine: senza, un indirizzo
     # presente due volte con grafie diverse riceve il digest doppio.

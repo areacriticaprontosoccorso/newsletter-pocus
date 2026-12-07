@@ -62,6 +62,9 @@ env:
   ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
   GMAIL_USER_POCUS: ${{ secrets.GMAIL_USER_POCUS }}
   GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+  # Iscritti nel KV privato di Cloudflare (worker/README.md). Senza queste due si usa subscribers.json.
+  ISCRITTI_URL: ${{ vars.ISCRITTI_URL }}
+  ISCRITTI_TOKEN: ${{ secrets.ISCRITTI_TOKEN }}
   TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
   TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
   # Vuoto quando il workflow parte da cron-job.org: l'invio resta il default.
