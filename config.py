@@ -16,8 +16,8 @@ GMAIL_USER         = os.environ.get("GMAIL_USER_POCUS", "")
 # La password app Google si copia con gli spazi ("abcd efgh ijkl mnop"): spazi, a capo e tab non fanno
 # parte della password, e un secret incollato male farebbe chiudere il login a Gmail.
 GMAIL_APP_PASSWORD = "".join(os.environ.get("GMAIL_APP_PASSWORD", "").split())
-# I destinatari sono l'unione di DESTINATARI_FISSI (nello script) e
-# subscribers.json, gestita da carica_destinatari().
+# I destinatari sono l'unione di DESTINATARI_FISSI (nello script) e degli
+# iscritti (KV privato di Cloudflare, oppure subscribers.json finché non è attivo), gestita da carica_destinatari().
 
 # Modalità prova a vuoto: esegue tutta la pipeline (feed, efetch, filtro, sintesi)
 # ma NON invia l'email; scrive l'HTML su file e logga la selezione per esteso.
