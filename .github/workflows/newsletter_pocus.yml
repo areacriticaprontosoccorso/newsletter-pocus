@@ -33,6 +33,10 @@ on:
         description: "Solo Instagram: pubblica SOLO su Instagram (carosello e Reel veri, didascalia normale; serve anche a recuperare un'uscita mancata), niente email, Telegram o Facebook"
         type: boolean
         default: false
+      solo_podcast:
+        description: "Solo podcast: genera il podcast e lo manda SOLO a te (AVVISI_EMAIL, o la casella della newsletter) con la mail come la vedrebbero gli iscritti; niente iscritti, Telegram o social"
+        type: boolean
+        default: false
       ripubblica_reel:
         description: "Ripubblica SOLO i Reel falliti dell'ultima corsa di questa settimana (niente mail, Telegram, carosello, nessuna chiamata a Claude)"
         type: boolean
@@ -41,12 +45,16 @@ on:
         description: "Rimanda SOLO la mail (se e' fallita): prende la corsa di questa settimana con '=== Email: FALLITO ===' (o quella di run_id) e la rimanda a tutti i destinatari; niente Reel, Telegram o social, nessuna chiamata a Claude o Gemini"
         type: boolean
         default: false
+      rigenera_podcast:
+        description: "Rifa' il podcast dal copione GIA' scritto (niente Claude, solo la voce Gemini) e, se riesce, rimanda a tutti la mail col podcast; prende la corsa di questa settimana con il podcast non riuscito (o quella di run_id). Se la voce viene scartata di nuovo non parte nessuna mail. Con dry_run prepara tutto senza spedire"
+        type: boolean
+        default: false
       ripubblica_cosa:
-        description: "Cosa ripubblicare (con ripubblica_reel): ig_schede, fb_schede, x, carosello, email (rimanda la sola mail, se e' fallita)"
+        description: "Cosa ripubblicare (con ripubblica_reel): ig_schede, fb_schede, x, ig_podcast, fb_podcast, carosello, email (rimanda la sola mail, se e' fallita)"
         type: string
-        default: "ig_schede"
+        default: "ig_schede,ig_podcast"
       run_id:
-        description: "Facoltativo, con ripubblica_reel o rimanda_email: numero della corsa da ripubblicare (dall'indirizzo della pagina del run)"
+        description: "Facoltativo, con ripubblica_reel, rimanda_email o rigenera_podcast: numero della corsa da ripubblicare (dall'indirizzo della pagina del run)"
         type: string
         default: ""
 
@@ -57,8 +65,6 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # POCUS non genera il podcast (solo EM e NIV): per riattivarlo togli questa riga (o metti '1').
-  PODCAST: '0'
   ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
   GMAIL_USER_POCUS: ${{ secrets.GMAIL_USER_POCUS }}
   GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
@@ -68,7 +74,8 @@ env:
   DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
   SOLO_FACEBOOK: ${{ inputs.solo_facebook && '1' || '' }}
   SOLO_INSTAGRAM: ${{ inputs.solo_instagram && '1' || '' }}
-  RIPUBBLICA: ${{ (inputs.ripubblica_reel || inputs.rimanda_email) && '1' || '' }}
+  RIPUBBLICA: ${{ (inputs.ripubblica_reel || inputs.rimanda_email || inputs.rigenera_podcast) && '1' || '' }}
+  SOLO_PODCAST: ${{ inputs.solo_podcast && '1' || '' }}
   AVVISI_EMAIL: ${{ secrets.AVVISI_EMAIL }}
   # Podcast allegato alla mail: voce Gemini. Senza la chiave la mail parte senza podcast.
   GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -141,7 +148,7 @@ jobs:
       # Podcast: Whisper (verifica della voce e sottotitoli), numeri in lettere, audio. Non
       # bloccante: se fallisce, la newsletter esce senza podcast. Il modello resta in cache.
       - name: Cache modelli e pacchetti del podcast
-        if: env.RIPUBBLICA != '1' && env.PODCAST != '0'
+        if: env.RIPUBBLICA != '1' || inputs.rigenera_podcast
         uses: actions/cache@v4
         with:
           path: |
@@ -151,7 +158,7 @@ jobs:
 
       - name: Installa dipendenze podcast
         id: dipendenze_podcast
-        if: env.RIPUBBLICA != '1' && env.PODCAST != '0'
+        if: env.RIPUBBLICA != '1' || inputs.rigenera_podcast
         continue-on-error: true
         timeout-minutes: 10
         run: pip install faster-whisper==1.2.1 num2words==0.5.14 soundfile librosa==0.11.0
@@ -188,7 +195,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           RUN_ID: ${{ inputs.run_id }}
-          RIPUBBLICA_COSA: ${{ inputs.rimanda_email && 'email' || inputs.ripubblica_cosa }}
+          RIPUBBLICA_COSA: ${{ inputs.rimanda_email && 'email' || inputs.rigenera_podcast && 'podcast_email' || inputs.ripubblica_cosa }}
+          # rigenera_podcast: voce Gemini (nessuna chiamata a Claude) e Whisper per la verifica
+          PODCAST_DIPENDENZE: ${{ steps.dipendenze_podcast.outcome || 'skipped' }}
+          TQDM_DISABLE: '1'
+          HF_HUB_DISABLE_PROGRESS_BARS: '1'
         run: python ripubblica.py
 
       # Caricato anche quando lo step precedente fallisce: il log e' proprio
@@ -213,7 +224,7 @@ jobs:
       # Email a AVVISI_EMAIL solo se un invio e' fallito o e' uscito incompleto (errori nel log
       # del run). Se va tutto bene non scrive. Mai bloccante. Non parte nelle prove.
       - name: Avvisa per email se qualcosa e' andato storto
-        if: always() && !inputs.dry_run && !inputs.solo_instagram && !inputs.solo_facebook
+        if: always() && !inputs.dry_run && !inputs.solo_instagram && !inputs.solo_facebook && !inputs.solo_podcast
         continue-on-error: true
         env:
           JOB_STATUS: ${{ job.status }}

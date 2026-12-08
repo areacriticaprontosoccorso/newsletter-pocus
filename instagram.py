@@ -1182,7 +1182,8 @@ def pubblica_reel_podcast(mp4, sezioni, didascalia, cfg, dry_run=False, saluti=N
             with open(os.path.join(cfg.IG_DIR, "didascalia-podcast.txt"), "w", encoding="utf-8") as f:
                 f.write(taglia_didascalia(didascalia) + "\n")
             log.info(f"Instagram (prova a vuoto): Reel del podcast {durata:.0f} s, {mb:.1f} MB in {dest}")
-            _reel_facebook(dest, didascalia, cfg, dry_run, "podcast", ai=True)
+            if getattr(cfg, "FB_REEL_PODCAST", True):
+                _reel_facebook(dest, didascalia, cfg, dry_run, "podcast", ai=True)
             _reel_youtube(dest, didascalia, cfg, dry_run, "podcast", ai=True)
             return "dry-run"
         log.info(f"Instagram: Reel del podcast pronto ({durata:.0f} s, {mb:.1f} MB)")
@@ -1190,7 +1191,7 @@ def pubblica_reel_podcast(mp4, sezioni, didascalia, cfg, dry_run=False, saluti=N
         if _fa(cfg, "ig_podcast"):
             ig = pubblica_reel(dest, didascalia, cfg.IG_USER_ID, token_instagram(cfg),
                                getattr(cfg, "FB_API_VERSION", "v21.0"), riserva=_github_disponibile())
-        if _fa(cfg, "fb_podcast"):
+        if _fa(cfg, "fb_podcast") and getattr(cfg, "FB_REEL_PODCAST", True):
             fb = _reel_facebook(dest, didascalia, cfg, dry_run, "podcast", ai=True)  # la voce e' sintetica
         if _fa(cfg, "ig_podcast"):
             ig = ig or _reel_instagram_da_github(dest, didascalia, cfg) or _reel_instagram_da_facebook(fb, didascalia, cfg)
