@@ -142,7 +142,7 @@ LI_ABILITATO     = True
 ARCHIVIO_ABILITATO = True
 ARCHIVIO_DIR       = "archivio"
 ARCHIVIO_FILE      = "digest-s{settimana}-{anno}.json"
-RIPUBBLICA_PREDEFINITE = "ig_schede"
+RIPUBBLICA_PREDEFINITE = "ig_schede,ig_podcast"
 # Invio SMTP: se Gmail chiude la connessione si riprova dopo queste pause (secondi). Un errore di
 # accesso o di contenuto non si ripete.
 SMTP_PAUSE_S = (30, 120)
@@ -389,6 +389,7 @@ NEWSLETTER_PAGE_URL = "https://areacriticaprontosoccorso.github.io/newsletter-po
 # Reel anche su Facebook: lo stesso video di Instagram, pubblicato sulla Pagina (FB_PAGE_ID / FB_PAGE_TOKEN).
 # Dove la didascalia di Instagram dice «dal link in bio», su Facebook va l'indirizzo vero (qui i link si cliccano).
 FB_REEL = True
+FB_REEL_PODCAST = False   # l'estratto del podcast non va su Facebook (stessi canali di NIV)
 FB_REEL_INVITO = "Iscriviti alla newsletter: " + NEWSLETTER_PAGE_URL
 
 # ═══════════════════════════════════════════════════════════════════════════════
@@ -722,11 +723,15 @@ PODCAST_INTRO = ("Benvenuti! Questa è la newsletter settimanale di ecografia cl
 PODCAST_TITOLO = "POCUS Weekly Digest"
 PODCAST_TEMA   = "ecografia clinica in emergenza-urgenza"
 PODCAST_CORSI  = "pocus"
-# Chiusura parlata: avvertenza, (se ci sono corsi in programma) l'invito ai corsi, saluti.
-# L'invito compare anche scritto sulle locandine, che appaiono mentre lo si dice.
+# Chiusura parlata: avvertenza, (se ci sono corsi in programma) l'invito ai corsi, l'invito a
+# iscriversi, saluti. L'invito ai corsi compare anche scritto sulle locandine, che appaiono mentre
+# lo si dice; sull'invito a iscriversi compare la schermata della pagina di iscrizione.
 PODCAST_CHIUSURA_AVVISO = ("Sintesi generate con l'intelligenza artificiale: verificate sempre sulle "
                            "fonti. Le sintesi complete e i link agli articoli sono nella newsletter.")
 PODCAST_CHIUSURA_CORSI = "Sei un medico d'emergenza-urgenza? Partecipa ai nostri corsi!"
+PODCAST_CHIUSURA_ISCRIZIONE = "Vuoi ricevere la newsletter per mail? Registrati alla nostra pagina!"   # "" = niente
+PODCAST_PAGINA_ISCRIZIONE = "index.html"     # pagina del repo da fotografare (quella di GitHub Pages)
+PODCAST_ISCRIZIONE_SEC = 5                   # quanto resta la schermata, dopo le locandine
 PODCAST_CHIUSURA_SALUTI = "Alla prossima."
 PODCAST_CHIUSURA = PODCAST_CHIUSURA_AVVISO + " " + PODCAST_CHIUSURA_SALUTI      # senza corsi
 
@@ -760,9 +765,9 @@ PODCAST_SOTTOTITOLI = True
 # Se il file non c'e', sigla sintetizzata e niente tappeto.
 PODCAST_MUSICA = "musica/podcast.mp3"
 PODCAST_MUSICA_DB = -22        # tappeto: LU sotto la voce (che e' a -16 LUFS)
-PODCAST_MUSICA_TAPPETO = (24.1, 131.3)      # pezzo del brano che gira in ciclo sotto la voce
+PODCAST_MUSICA_TAPPETO = (16.0, 54.0)      # pezzo del brano che gira in ciclo sotto la voce
 # Sigle: (secondo di partenza, durata, dissolvenza in entrata, dissolvenza in uscita), in secondi.
-PODCAST_SIGLA_MUSICA = {"ini": (20.2, 3.9, 0.02, 0.9), "fin": (129.3, 4.6, 0.3, 1.2)}
+PODCAST_SIGLA_MUSICA = {"ini": (40.0, 4.0, 0.02, 0.9), "fin": (53.4, 4.6, 0.3, 1.2)}
 PODCAST_MUSICA_CREDITO = ""    # riga in fondo alla mail e alle didascalie (autore e licenza del brano)
 PODCAST_SIGLA = True
 PODCAST_SIGLA_DB = -6      # loudness della sigla rispetto alla voce (LUFS): resta sotto, senza sparire
@@ -776,7 +781,7 @@ PODCAST_TENTATIVI      = 3
 # EM passa alla voce di riserva, NIV e POCUS mandano la mail senza podcast (con avviso).
 PODCAST_SOGLIA_MINIMA  = 0.75
 # Minimo per ogni sezione (un articolo): sotto, la voce si scarta anche se la media e' buona.
-PODCAST_SOGLIA_SEZIONE = 0.65
+PODCAST_SOGLIA_SEZIONE = 0.60
 # Pulizia della voce prima della normalizzazione (filtro passa-alto e riduzione del rumore).
 PODCAST_PULIZIA        = True
 PODCAST_WHISPER_MODELLO = os.environ.get("PODCAST_WHISPER", "small")
