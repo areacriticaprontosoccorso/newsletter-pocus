@@ -389,7 +389,7 @@ NEWSLETTER_PAGE_URL = "https://areacriticaprontosoccorso.github.io/newsletter-po
 # Reel anche su Facebook: lo stesso video di Instagram, pubblicato sulla Pagina (FB_PAGE_ID / FB_PAGE_TOKEN).
 # Dove la didascalia di Instagram dice «dal link in bio», su Facebook va l'indirizzo vero (qui i link si cliccano).
 FB_REEL = True
-FB_REEL_PODCAST = False   # l'estratto del podcast non va su Facebook (stessi canali di NIV)
+FB_REEL_PODCAST = True    # l'estratto del podcast va anche su Facebook
 FB_REEL_INVITO = "Iscriviti alla newsletter: " + NEWSLETTER_PAGE_URL
 
 # ═══════════════════════════════════════════════════════════════════════════════
