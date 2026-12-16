@@ -12,11 +12,11 @@ risponde, il digest non viene inviato e GitHub Actions segnala l'errore.
 
 Test offline: `python -m unittest discover -s tests -v`.
 
-### Nota privacy
-Il repository pubblico include `subscribers.json` con email dei destinatari.
-Migrare l'elenco su storage privato prima di rimuovere il file; serve anche
-affrontare la cronologia Git, poiche' la cancellazione ordinaria lascia visibili
-i dati nelle commit precedenti.
+### Iscritti privati
+Gli iscritti stanno nel KV privato di Cloudflare, non su GitHub: il Worker `newsletter-pocus` li salva lì e
+l'invio li scarica con un token (`ISCRITTI_URL` e `ISCRITTI_TOKEN`). Finché le due variabili non sono impostate si usa
+ancora `subscribers.json`. Passaggio e prove: [`worker/README.md`](worker/README.md). La cronologia di Git
+conserva comunque il vecchio file (vedi il passo 6 della guida).
 
 ## Avvisi dei corsi
 
