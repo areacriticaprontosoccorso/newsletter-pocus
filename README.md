@@ -68,6 +68,7 @@ Ogni mercoledì, prima della mail, si genera il podcast della settimana: una voc
 
 - **Codice:** `podcast.py` è lo stesso file di newsletter-ps e Newsletter-NIV (copia identica in tutti e tre: se lo modifichi, modificalo ovunque). Testi e limiti nel blocco «PODCAST SETTIMANALE» di `config.py`: `PODCAST_INTRO`, `PODCAST_PROMPT` (copione sull'ecografia clinica), `PODCAST_PRONUNCIA_IT` e `PODCAST_GRAFIA_FONETICA` (POCUS, eFAST, VExUS, point-of-care…), `PODCAST_TITOLO`, `PODCAST_TEMA`.
 - **Passi:** copione scritto da Claude e controllato (ogni numero deve stare nell'abstract o nella sintesi), voce Gemini TTS, verifica con Whisper, MP3 e video. Le schede del video sono quelle essenziali di Instagram. Controlli della voce come in NIV (note di regia lette, rumori, punteggio minimo).
+- **Pulizia:** alla fine di ogni blocco `togli_fruscio_in_coda` azzera gli eventuali colpi di fruscio forti quanto la voce (solo negli ultimi 1,5 s del blocco; la durata non cambia).
 - **Secret:** `GEMINI_API_KEY` (lo stesso di EM e NIV: la quota gratuita di Gemini si azzera ogni giorno e le tre newsletter escono in giorni diversi). Senza, o se qualcosa fallisce, la mail parte **senza** podcast e arriva l'avviso per email. Se l'invio con l'allegato fallisce, la mail si rispedisce senza.
 - **Spegnerlo:** variabile `PODCAST=0`.
 - **Rifare la voce:** *Run workflow* → **rigenera_podcast** (dal copione già scritto; se riesce rimanda la mail).
