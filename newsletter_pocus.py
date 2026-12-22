@@ -991,7 +991,8 @@ def prossimi_slot_feriali(n):
 def testo_post_articolo(a, indice, totale, wl):
     meta = cfg.TIPI_ARTICOLO.get(a.get("tipo") or "")
     limite = (a.get("limite") or "").strip()
-    return cfg.POST_GIORNALIERO.format(
+    auguri = cfg.AUGURI + "\n\n" if cfg.AUGURI and indice == 1 else ""      # solo in testa al primo post
+    return auguri + cfg.POST_GIORNALIERO.format(
         settimana=wl["settimana"], anno=wl["anno"], i=indice, tot=totale,
         titolo=a["titolo"], rivista=a["rivista"], data=a["data"],
         badge=f" · {meta['label'].upper()}" if meta else "",
@@ -1404,6 +1405,11 @@ def build_html(articoli, corsi=None, podcast_allegato=None):
     _nomi = [r["nlmta"] for r in cfg.RIVISTE]
     credito = getattr(cfg, "PODCAST_MUSICA_CREDITO", "") if podcast_allegato and os.path.exists(
         getattr(cfg, "PODCAST_MUSICA", "") or "") else ""
+    riga_auguri = (
+        f'<tr><td style="background:{cfg.AUGURI_COLORE};padding:16px 32px;text-align:center;'
+        f'font-family:Georgia,serif;font-size:18px;font-weight:700;line-height:1.4;color:#ffffff;">'
+        f'{esc(cfg.AUGURI)}</td></tr>'
+    ) if cfg.AUGURI else ""
     riga_podcast = (
         f'      <tr><td style="background:#e8f3f6;padding:14px 32px;border-bottom:1px solid #cfe3ea;">'
         f'<span style="font-family:monospace;font-size:10px;font-weight:700;letter-spacing:2px;'
@@ -1427,6 +1433,7 @@ def build_html(articoli, corsi=None, podcast_allegato=None):
 <table width="100%" cellpadding="0" cellspacing="0" bgcolor="#f0ebe3">
   <tr><td align="center" style="padding:32px 16px;">
     <table width="640" cellpadding="0" cellspacing="0" style="max-width:640px;width:100%;">
+      {riga_auguri}
       <tr>
         <td style="background:{cfg.COLOR_DARK};padding:0;">
           <table width="100%" cellpadding="0" cellspacing="0">
@@ -1631,7 +1638,9 @@ def telegram_send_message(bot_token, chat_id, text, parse_mode="HTML"):
 def build_telegram_header(articoli):
     """Crea il messaggio di intestazione per Telegram."""
     wl = numero_settimana()
+    auguri = f"🎄 <b>{esc(cfg.AUGURI)}</b>\n\n" if cfg.AUGURI else ""
     return (
+        f"{auguri}"
         f"📡 <b>POCUS Weekly Digest</b>\n"
         f"Settimana {wl['settimana']} · {wl['giorno']} {wl['mese']} {wl['anno']}\n"
         f"<i>{esc(cfg.NOME_SERVIZIO)}</i>\n\n"

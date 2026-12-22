@@ -62,6 +62,13 @@ Alla fine di ogni run (`avviso.py`, ultimo passo del workflow) il log del run vi
 
 Serve il secret `AVVISI_EMAIL` (l'indirizzo che riceve gli avvisi; senza, l'avviso va all'indirizzo mittente della newsletter). Non partono nelle prove (`dry_run`, `solo_*`). Un avviso che non riesce a partire non fa mai fallire il run. `avviso.py` è una copia identica nei tre repo (EM, POCUS, NIV): se lo modifichi, modificalo in tutti e tre.
 
+## Auguri a tempo
+
+`AUGURI_TESTO` in `config.py` compare solo nelle uscite fra `AUGURI_DAL` e `AUGURI_AL` (giorni compresi,
+ora di Roma), poi sparisce da solo: detto dalla voce del podcast in apertura e in chiusura, scritto sulla
+copertina del video e sulla prima immagine di Instagram, in testa alla mail, al primo messaggio Telegram e
+alle didascalie social. Per riusarlo basta cambiare testo e date; `AUGURI_TESTO = ""` lo spegne.
+
 ## Podcast (allegato alla mail)
 
 Ogni mercoledì, prima della mail, si genera il podcast della settimana: una voce, come quelli di EM e NIV Weekly Digest. La durata segue il numero di articoli (POCUS esce con 1-5 articoli: circa 35-42 parole di commento per articolo, più saluto e chiusura). Parte **allegato alla mail degli iscritti** come video MP4 (copertina, le schede degli articoli che scorrono mentre se ne parla, sottotitoli; in coda la locandina del corso POCUS con l'invito a voce, la schermata della pagina di iscrizione per 5 secondi con «Vuoi ricevere la newsletter per mail? Registrati alla nostra pagina!» e i loghi), o come MP3 se il video supera `MAIL_MAX_MB` (15 MB) o se schede e podcast insieme superano `MAIL_TOTALE_MAX_MB` (17 MB). Nella mail compare la riga «Podcast».
