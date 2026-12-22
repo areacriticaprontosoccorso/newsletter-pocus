@@ -883,7 +883,7 @@ LOG_FILE = os.path.join(DIR_BASE, "newsletter_pocus.log")
 AUGURI_TESTO = ("Buone feste da parte della Medicina di Emergenza-Urgenza 2 "
                 "dell'Ospedale San Giovanni Bosco di Torino")
 AUGURI_DAL   = "2026-12-22"     # primo e ultimo giorno, compresi (fuso di Roma)
-AUGURI_AL    = "2026-12-27"
+AUGURI_AL    = "2027-01-03"
 AUGURI_COLORE = "#a3202a"       # fascia con la scritta
 
 
