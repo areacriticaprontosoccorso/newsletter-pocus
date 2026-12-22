@@ -280,7 +280,8 @@ class ReelPodcast(unittest.TestCase):
                 self.assertEqual(nl.pubblica_reel_podcast(WL), "123")
         args, kw = reel.call_args
         self.assertEqual(args[0], mp4)
-        self.assertTrue(args[2].startswith("POCUS Weekly Digest — il podcast della settimana 47/2026"))
+        config_auguri = cfg.AUGURI + "\n\n" if cfg.AUGURI else ""      # nei giorni di festa stanno in testa
+        self.assertTrue(args[2].removeprefix(config_auguri).startswith("POCUS Weekly Digest — il podcast della settimana 47/2026"))
         self.assertEqual(kw["saluti"], [100, 108])
 
 
