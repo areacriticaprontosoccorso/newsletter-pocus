@@ -12,7 +12,9 @@ from zoneinfo import ZoneInfo
 # CREDENZIALI E DESTINATARI (letti da variabili d'ambiente — MAI hardcoded)
 # ═══════════════════════════════════════════════════════════════════════════════
 ANTHROPIC_API_KEY  = os.environ.get("ANTHROPIC_API_KEY", "")
-ANTHROPIC_MODEL    = "claude-sonnet-5"
+ANTHROPIC_MODEL    = "claude-sonnet-5-6"   # dal 27/12/2026
+# Quanto ragiona il modello (low | medium | high): con Sonnet 5.6 non si puo' spegnere.
+EFFORT_CLAUDE      = "low"
 # Invio via SMTP con password per le app: nessuna dipendenza da Google Cloud.
 GMAIL_USER         = os.environ.get("GMAIL_USER_POCUS", "")
 # La password app Google si copia con gli spazi ("abcd efgh ijkl mnop"): spazi, a capo e tab non fanno
