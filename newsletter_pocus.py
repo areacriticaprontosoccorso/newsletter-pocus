@@ -34,6 +34,7 @@ from zoneinfo import ZoneInfo
 from datetime import datetime, timedelta, timezone, time as dt_time
 
 import config as cfg
+import controlli
 import corsi as avvisi
 import instagram
 import telegram_podcast
@@ -1106,6 +1107,23 @@ def prossimi_slot_corsi(n):
     return slot
 
 
+def registra_controlli(articoli):
+    """Controllo automatico delle sintesi (controlli.py): solo log e archivio, nessuna chiamata
+    API. Mai bloccante."""
+    for art in articoli:
+        try:
+            art["lint"] = controlli.controlla_sintesi(art)
+        except Exception as e:
+            log.warning(f"Controllo della sintesi non eseguito (PMID {art.get('pmid')}): {e}")
+            continue
+        if art["lint"]:
+            log.warning(f"    PMID {art['pmid']}: controllo sintesi ({len(art['lint'])}): "
+                        + " | ".join(art["lint"][:5]))
+    puliti = sum(1 for a in articoli if a.get("lint") == [])
+    log.info(f"Controllo delle sintesi: {puliti}/{len(articoli)} senza osservazioni")
+    return articoli
+
+
 def salva_archivio(wl, pubblicati):
     """Gli articoli scelti (con sintesi) in un JSON per settimana: il workflow lo carica come
     artifact e ripubblica.py lo usa per rifare solo i Reel falliti, senza nuove chiamate a Claude.
@@ -1833,7 +1851,7 @@ def main():
             "Controllare gli errori API qui sopra."
         )
         return False
-    selezionati = con_sintesi
+    selezionati = registra_controlli(con_sintesi)
     salva_archivio(wl, selezionati)
 
     log.info("Generazione schede PNG...")

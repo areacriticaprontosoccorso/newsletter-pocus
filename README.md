@@ -87,6 +87,10 @@ Ogni mercoledì, prima della mail, si genera il podcast della settimana: una voc
 - **Prova:** il run con `dry_run` genera il podcast senza inviare nulla; lo trovi nell'artifact, cartella `podcast/`.
 - **Musica:** `musica/podcast.mp3` (brano «measured_response», diverso da EM e NIV): sigle d'apertura e di chiusura e tappeto sotto la voce (`PODCAST_SIGLA_MUSICA`, `PODCAST_MUSICA_TAPPETO`). Autore e licenza in `PODCAST_MUSICA_CREDITO`.
 
+## Controllo automatico delle sintesi
+
+Dopo la sintesi, `controlli.py` verifica ogni scheda senza chiamate API: numeri assenti dall'abstract, accenti, falsi amici, sigle inglesi, lunghezza dei campi. È lo stesso controllo di newsletter-ps (`controlla_lint`), adattato all'ecografia (`E/e'` non è un accento sbagliato). **Segnala e basta**: l'esito va nel log («controllo sintesi») e nell'archivio della settimana (campo `lint`), l'articolo esce comunque e non parte nessuna email di avviso. Non è una validazione clinica.
+
 ## Instagram
 
 Il mercoledì, dopo la mail, esce su Instagram **un carosello** con le schede degli articoli e la locandina del corso POCUS. Le diapositive sono
