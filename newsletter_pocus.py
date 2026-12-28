@@ -33,6 +33,7 @@ from email import encoders
 from zoneinfo import ZoneInfo
 from datetime import datetime, timedelta, timezone, time as dt_time
 
+import auguri_gif
 import config as cfg
 import controlli
 import corsi as avvisi
@@ -1465,6 +1466,11 @@ def build_html(articoli, corsi=None, podcast_allegato=None):
         f'font-family:Georgia,serif;font-size:18px;font-weight:700;line-height:1.4;color:#ffffff;">'
         f'{esc(cfg.AUGURI)}</td></tr>'
     ) if cfg.AUGURI else ""
+    if cfg.AUGURI_GIF:      # la GIF sta nel repository: non pesa sugli allegati
+        riga_auguri = (
+            f'<tr><td style="padding:0;line-height:0;"><img src="{esc(cfg.URL_RAW_REPO + cfg.AUGURI_GIF)}" '
+            f'alt="{esc(cfg.AUGURI)}" width="640" style="display:block;width:100%;height:auto;border:0;" /></td></tr>'
+        ) + riga_auguri
     riga_podcast = (
         f'      <tr><td style="background:#e8f3f6;padding:14px 32px;border-bottom:1px solid #cfe3ea;">'
         f'<span style="font-family:monospace;font-size:10px;font-weight:700;letter-spacing:2px;'
@@ -1693,7 +1699,7 @@ def telegram_send_message(bot_token, chat_id, text, parse_mode="HTML"):
 def build_telegram_header(articoli):
     """Crea il messaggio di intestazione per Telegram."""
     wl = numero_settimana()
-    auguri = f"🎄 <b>{esc(cfg.AUGURI)}</b>\n\n" if cfg.AUGURI else ""
+    auguri = f"{cfg.AUGURI_EMOJI} <b>{esc(cfg.AUGURI)}</b>\n\n" if cfg.AUGURI else ""
     return (
         f"{auguri}"
         f"📡 <b>POCUS Weekly Digest</b>\n"
@@ -1771,6 +1777,7 @@ def invia_telegram(articoli, corsi=None):
         return False
 
     successi = 0
+    auguri_gif.invia_telegram(bot_token, chat_id, cfg)      # solo nel periodo degli auguri
 
     # 1. Intestazione
     header = build_telegram_header(articoli)
