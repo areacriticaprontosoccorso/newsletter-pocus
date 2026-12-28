@@ -1,6 +1,8 @@
-name: Auguri di Natale su Telegram (una tantum)
+name: Auguri di Capodanno su Telegram (una tantum)
 
 on:
+  schedule:
+    - cron: '7 9 1 1 *'      # 1 gennaio, 10:07 ora di Roma; negli anni dopo il 2027 non invia
   workflow_dispatch:
     inputs:
       modalita:
@@ -18,23 +20,24 @@ jobs:
     steps:
       - name: Auguri sul canale
         env:
-          MODALITA: ${{ inputs.modalita }}
+          MODALITA: ${{ github.event_name == 'schedule' && 'invio' || inputs.modalita }}
           TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
           TESTO: |
-            Buon Natale dalla Medicina d'Emergenza-Urgenza 🎄
+            Buon 2027 dalla Medicina d'Emergenza-Urgenza 🎆
 
-            Grazie per averci letto e ascoltato quest'anno. A Voi e alle Vostre famiglie, i nostri auguri di un sereno Natale e di un felice 2027.
+            Grazie per continuare a leggerci e ascoltarci. A Voi e alle Vostre famiglie, i nostri auguri di un sereno e felice 2027.
 
-            Un augurio speciale a chi sarà di turno.
+            Un augurio speciale a chi è di turno.
 
             L'équipe della Medicina d'Emergenza-Urgenza
             Ospedale San Giovanni Bosco, Torino
         run: |
+          [ "$(date +%Y)" -le 2027 ] || { echo "Periodo finito"; exit 0; }
           api="https://api.telegram.org/bot$TOKEN"
           curl -sS --fail "$api/getChat" --data-urlencode "chat_id=$CHAT" | jq -r '"Canale: " + .result.title'
           if [ "$MODALITA" = "invio" ]; then
-            curl -sS --fail -o natale.gif https://raw.githubusercontent.com/areacriticaprontosoccorso/newsletter-ps/main/auguri/natale.gif
-            curl -sS --fail -o /dev/null "$api/sendAnimation" --form-string "chat_id=$CHAT" --form-string "caption=$TESTO" -F "animation=@natale.gif"
+            curl -sS --fail -o capodanno.gif https://raw.githubusercontent.com/areacriticaprontosoccorso/newsletter-pocus/main/auguri/capodanno.gif
+            curl -sS --fail -o /dev/null "$api/sendAnimation" --form-string "chat_id=$CHAT" --form-string "caption=$TESTO" -F "animation=@capodanno.gif"
             echo "Auguri pubblicati"
           fi

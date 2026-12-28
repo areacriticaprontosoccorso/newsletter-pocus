@@ -24,6 +24,10 @@ def un_articolo():
             "pubtypes": [], "pubdate_dt": None}
 
 
+# Mai chiamate vere a Telegram dai test, nemmeno nei giorni della GIF degli auguri.
+patch("auguri_gif.invia_telegram", return_value=False).start()
+
+
 class MailTest(unittest.TestCase):
     def test_avviso_in_cima_prima_degli_articoli(self):
         h = np_.build_html([un_articolo()], [un_corso()])
