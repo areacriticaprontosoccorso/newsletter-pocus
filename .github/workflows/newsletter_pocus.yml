@@ -8,6 +8,7 @@ on:
       - 'avviso.py'
       - 'x_social.py'
       - 'ripubblica.py'
+      - 'installa_ffmpeg.sh'
       - 'podcast.py'
       - 'telegram_podcast.py'
       - 'youtube.py'
@@ -144,7 +145,8 @@ jobs:
 
       - name: Installa ffmpeg (Reel per Instagram)
         continue-on-error: true
-        run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+        timeout-minutes: 8
+        run: bash installa_ffmpeg.sh
 
       # Podcast: Whisper (verifica della voce e sottotitoli), numeri in lettere, audio. Non
       # bloccante: se fallisce, la newsletter esce senza podcast. Il modello resta in cache.
