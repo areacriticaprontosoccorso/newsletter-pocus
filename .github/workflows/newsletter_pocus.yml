@@ -17,6 +17,7 @@ on:
       - 'newsletter_pocus.py'
       - 'pocus_search.py'
       - 'config.py'
+      - 'controlli.py'
       - 'tests/**'
       - '.github/workflows/newsletter_pocus.yml'
   workflow_dispatch:  # Lancio manuale e da cron-job.org
