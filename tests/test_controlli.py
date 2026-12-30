@@ -47,6 +47,11 @@ class Lingua(unittest.TestCase):
         self.assertEqual(len(controlli.controlla_sintesi(
             art("breve", rilevanza="a " * 31, limite="a " * 26))), 3)
 
+    def test_tolleranza_sulle_parole(self):
+        for n, segnalata in ((84, True), (85, False), (89, False), (125, False), (126, True)):
+            with self.subTest(n):
+                self.assertEqual(bool(controlli.controlla_sintesi(art("parola " * n))), segnalata)
+
     def test_senza_abstract_basta_una_frase(self):
         self.assertEqual(controlli.controlla_sintesi(art("Abstract assente.", abstract="")), [])
 

@@ -6,6 +6,7 @@ Non ferma e non riscrive nulla: i problemi finiscono nel log e nell'archivio del
 import re
 
 PAROLE_SINTESI       = (90, 120)   # intervallo chiesto dal prompt, estremi inclusi
+TOLLERANZA_PAROLE    = 5           # 89 o 122 parole non meritano una segnalazione
 MAX_PAROLE_RILEVANZA = 30
 MAX_PAROLE_LIMITE    = 25
 NUMERI_MIN_CIFRE     = 2           # gli interi di una cifra non si controllano
@@ -107,7 +108,7 @@ def controlla_sintesi(art):
     abstract = art.get("abstract") or ""
     problemi = []
     n, (lo, hi) = len(sintesi.split()), PAROLE_SINTESI
-    if abstract and not lo <= n <= hi:     # senza abstract il prompt chiede una frase sola
+    if abstract and not lo - TOLLERANZA_PAROLE <= n <= hi + TOLLERANZA_PAROLE:     # senza abstract il prompt chiede una frase sola
         problemi.append(f"la sintesi ha {n} parole: deve averne da {lo} a {hi}")
     if len(rilevanza.split()) > MAX_PAROLE_RILEVANZA:
         problemi.append(f"la rilevanza supera {MAX_PAROLE_RILEVANZA} parole")
