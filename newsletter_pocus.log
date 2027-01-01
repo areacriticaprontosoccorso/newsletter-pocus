@@ -918,3 +918,20 @@
 2026-12-04 08:38:43,105 [INFO] YouTube (prova a vuoto): schede, stesso video di Instagram; titolo e descrizione in /tmp/tmptt8n1620/
 2026-12-04 08:38:43,110 [INFO] YouTube: video pubblicato -> https://youtu.be/VID1 (0.0 MB)
 2026-12-04 08:38:43,117 [INFO] YouTube: YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN mancanti - non pubblico
+2026-12-28 13:39:16,091 [INFO] Auguri: GIF in apertura di v.mp4
+2026-12-28 13:39:16,266 [WARNING] Auguri: manca auguri/non-esiste.gif, l'uscita prosegue senza GIF
+2026-12-28 13:39:16,266 [WARNING] Auguri: manca auguri/non-esiste.gif, l'uscita prosegue senza GIF
+2027-01-01 07:00:00,295 [ERROR]     post corso fallito: boom
+2027-01-01 07:00:00,295 [INFO] Facebook corsi: 0/1 post programmati
+2027-01-01 07:00:00,296 [INFO]     corso 'Corso base di ecografia' programmato per Fri 01/01 12:30 -> 1_2
+2027-01-01 07:00:00,296 [INFO] Facebook corsi: 1/1 post programmati
+2027-01-01 07:00:00,296 [WARNING]     locandina non caricata (upload fallito): post solo testo
+2027-01-01 07:00:00,296 [INFO]     corso 'Corso base di ecografia' programmato per Fri 01/01 12:30 -> 1_2
+2027-01-01 07:00:00,296 [INFO] Facebook corsi: 1/1 post programmati
+2027-01-01 07:00:00,297 [INFO]     corso 'Corso base di ecografia' programmato per Fri 01/01 12:30 -> 1_2
+2027-01-01 07:00:00,297 [INFO] Facebook corsi: 1/1 post programmati
+2027-01-01 07:00:00,298 [INFO] Telegram: inviati 4/4 messaggi al canale
+2027-01-01 07:00:00,299 [INFO] Telegram: inviati 3/3 messaggi al canale
+2027-01-01 07:00:01,288 [INFO] Auguri: GIF in apertura di v.mp4
+2027-01-01 07:00:01,531 [WARNING] Auguri: manca auguri/non-esiste.gif, l'uscita prosegue senza GIF
+2027-01-01 07:00:01,531 [WARNING] Auguri: manca auguri/non-esiste.gif, l'uscita prosegue senza GIF
